@@ -1,0 +1,1793 @@
+year,table,region,category,organ_group,count
+2022,transplants,British Columbia,NDD,Kidney single pediatric,5
+2022,transplants,British Columbia,DCD,Kidney single pediatric,2
+2022,transplants,British Columbia,LR,Kidney single pediatric,1
+2022,transplants,British Columbia,LUR,Kidney single pediatric,0
+2022,transplants,British Columbia,Total,Kidney single pediatric,8
+2022,transplants,Alberta,NDD,Kidney single pediatric,8
+2022,transplants,Alberta,DCD,Kidney single pediatric,0
+2022,transplants,Alberta,LR,Kidney single pediatric,4
+2022,transplants,Alberta,LUR,Kidney single pediatric,2
+2022,transplants,Alberta,Total,Kidney single pediatric,14
+2022,transplants,Saskatchewan,NDD,Kidney single pediatric,0
+2022,transplants,Saskatchewan,DCD,Kidney single pediatric,0
+2022,transplants,Saskatchewan,LR,Kidney single pediatric,0
+2022,transplants,Saskatchewan,LUR,Kidney single pediatric,0
+2022,transplants,Saskatchewan,Total,Kidney single pediatric,0
+2022,transplants,Manitoba,NDD,Kidney single pediatric,2
+2022,transplants,Manitoba,DCD,Kidney single pediatric,0
+2022,transplants,Manitoba,LR,Kidney single pediatric,2
+2022,transplants,Manitoba,LUR,Kidney single pediatric,0
+2022,transplants,Manitoba,Total,Kidney single pediatric,4
+2022,transplants,Ontario,NDD,Kidney single pediatric,16
+2022,transplants,Ontario,DCD,Kidney single pediatric,0
+2022,transplants,Ontario,LR,Kidney single pediatric,8
+2022,transplants,Ontario,LUR,Kidney single pediatric,3
+2022,transplants,Ontario,Total,Kidney single pediatric,27
+2022,transplants,Quebec,NDD,Kidney single pediatric,8
+2022,transplants,Quebec,DCD,Kidney single pediatric,0
+2022,transplants,Quebec,LR,Kidney single pediatric,2
+2022,transplants,Quebec,LUR,Kidney single pediatric,3
+2022,transplants,Quebec,Total,Kidney single pediatric,13
+2022,transplants,Nova Scotia,NDD,Kidney single pediatric,1
+2022,transplants,Nova Scotia,DCD,Kidney single pediatric,0
+2022,transplants,Nova Scotia,LR,Kidney single pediatric,0
+2022,transplants,Nova Scotia,LUR,Kidney single pediatric,0
+2022,transplants,Nova Scotia,Total,Kidney single pediatric,1
+2022,transplants,Canada,NDD,Kidney single pediatric,40
+2022,transplants,Canada,DCD,Kidney single pediatric,2
+2022,transplants,Canada,LR,Kidney single pediatric,17
+2022,transplants,Canada,LUR,Kidney single pediatric,8
+2022,transplants,Canada,Total,Kidney single pediatric,67
+2022,transplants,British Columbia,NDD,Kidney single adult,142
+2022,transplants,British Columbia,DCD,Kidney single adult,60
+2022,transplants,British Columbia,LR,Kidney single adult,27
+2022,transplants,British Columbia,LUR,Kidney single adult,46
+2022,transplants,British Columbia,Total,Kidney single adult,275
+2022,transplants,Alberta,NDD,Kidney single adult,148
+2022,transplants,Alberta,DCD,Kidney single adult,29
+2022,transplants,Alberta,LR,Kidney single adult,29
+2022,transplants,Alberta,LUR,Kidney single adult,34
+2022,transplants,Alberta,Total,Kidney single adult,240
+2022,transplants,Saskatchewan,NDD,Kidney single adult,17
+2022,transplants,Saskatchewan,DCD,Kidney single adult,14
+2022,transplants,Saskatchewan,LR,Kidney single adult,6
+2022,transplants,Saskatchewan,LUR,Kidney single adult,0
+2022,transplants,Saskatchewan,Total,Kidney single adult,37
+2022,transplants,Manitoba,NDD,Kidney single adult,17
+2022,transplants,Manitoba,DCD,Kidney single adult,19
+2022,transplants,Manitoba,LR,Kidney single adult,11
+2022,transplants,Manitoba,LUR,Kidney single adult,16
+2022,transplants,Manitoba,Total,Kidney single adult,63
+2022,transplants,Ontario,NDD,Kidney single adult,271
+2022,transplants,Ontario,DCD,Kidney single adult,180
+2022,transplants,Ontario,LR,Kidney single adult,122
+2022,transplants,Ontario,LUR,Kidney single adult,91
+2022,transplants,Ontario,Total,Kidney single adult,664
+2022,transplants,Quebec,NDD,Kidney single adult,162
+2022,transplants,Quebec,DCD,Kidney single adult,88
+2022,transplants,Quebec,LR,Kidney single adult,29
+2022,transplants,Quebec,LUR,Kidney single adult,34
+2022,transplants,Quebec,Total,Kidney single adult,313
+2022,transplants,Nova Scotia,NDD,Kidney single adult,42
+2022,transplants,Nova Scotia,DCD,Kidney single adult,16
+2022,transplants,Nova Scotia,LR,Kidney single adult,2
+2022,transplants,Nova Scotia,LUR,Kidney single adult,13
+2022,transplants,Nova Scotia,Total,Kidney single adult,73
+2022,transplants,Canada,NDD,Kidney single adult,799
+2022,transplants,Canada,DCD,Kidney single adult,406
+2022,transplants,Canada,LR,Kidney single adult,226
+2022,transplants,Canada,LUR,Kidney single adult,234
+2022,transplants,Canada,Total,Kidney single adult,1665
+2022,transplants,British Columbia,NDD,En bloc kidney pediatric,0
+2022,transplants,British Columbia,DCD,En bloc kidney pediatric,0
+2022,transplants,British Columbia,LR,En bloc kidney pediatric,
+2022,transplants,British Columbia,LUR,En bloc kidney pediatric,
+2022,transplants,British Columbia,Total,En bloc kidney pediatric,0
+2022,transplants,Alberta,NDD,En bloc kidney pediatric,1
+2022,transplants,Alberta,DCD,En bloc kidney pediatric,0
+2022,transplants,Alberta,LR,En bloc kidney pediatric,
+2022,transplants,Alberta,LUR,En bloc kidney pediatric,
+2022,transplants,Alberta,Total,En bloc kidney pediatric,1
+2022,transplants,Saskatchewan,NDD,En bloc kidney pediatric,0
+2022,transplants,Saskatchewan,DCD,En bloc kidney pediatric,0
+2022,transplants,Saskatchewan,LR,En bloc kidney pediatric,
+2022,transplants,Saskatchewan,LUR,En bloc kidney pediatric,
+2022,transplants,Saskatchewan,Total,En bloc kidney pediatric,0
+2022,transplants,Manitoba,NDD,En bloc kidney pediatric,0
+2022,transplants,Manitoba,DCD,En bloc kidney pediatric,0
+2022,transplants,Manitoba,LR,En bloc kidney pediatric,
+2022,transplants,Manitoba,LUR,En bloc kidney pediatric,
+2022,transplants,Manitoba,Total,En bloc kidney pediatric,0
+2022,transplants,Ontario,NDD,En bloc kidney pediatric,0
+2022,transplants,Ontario,DCD,En bloc kidney pediatric,0
+2022,transplants,Ontario,LR,En bloc kidney pediatric,
+2022,transplants,Ontario,LUR,En bloc kidney pediatric,
+2022,transplants,Ontario,Total,En bloc kidney pediatric,0
+2022,transplants,Quebec,NDD,En bloc kidney pediatric,0
+2022,transplants,Quebec,DCD,En bloc kidney pediatric,0
+2022,transplants,Quebec,LR,En bloc kidney pediatric,
+2022,transplants,Quebec,LUR,En bloc kidney pediatric,
+2022,transplants,Quebec,Total,En bloc kidney pediatric,0
+2022,transplants,Nova Scotia,NDD,En bloc kidney pediatric,0
+2022,transplants,Nova Scotia,DCD,En bloc kidney pediatric,0
+2022,transplants,Nova Scotia,LR,En bloc kidney pediatric,
+2022,transplants,Nova Scotia,LUR,En bloc kidney pediatric,
+2022,transplants,Nova Scotia,Total,En bloc kidney pediatric,0
+2022,transplants,Canada,NDD,En bloc kidney pediatric,1
+2022,transplants,Canada,DCD,En bloc kidney pediatric,0
+2022,transplants,Canada,LR,En bloc kidney pediatric,
+2022,transplants,Canada,LUR,En bloc kidney pediatric,
+2022,transplants,Canada,Total,En bloc kidney pediatric,1
+2022,transplants,British Columbia,NDD,En bloc kidney adult,0
+2022,transplants,British Columbia,DCD,En bloc kidney adult,0
+2022,transplants,British Columbia,LR,En bloc kidney adult,
+2022,transplants,British Columbia,LUR,En bloc kidney adult,
+2022,transplants,British Columbia,Total,En bloc kidney adult,0
+2022,transplants,Alberta,NDD,En bloc kidney adult,1
+2022,transplants,Alberta,DCD,En bloc kidney adult,0
+2022,transplants,Alberta,LR,En bloc kidney adult,
+2022,transplants,Alberta,LUR,En bloc kidney adult,
+2022,transplants,Alberta,Total,En bloc kidney adult,1
+2022,transplants,Saskatchewan,NDD,En bloc kidney adult,0
+2022,transplants,Saskatchewan,DCD,En bloc kidney adult,0
+2022,transplants,Saskatchewan,LR,En bloc kidney adult,
+2022,transplants,Saskatchewan,LUR,En bloc kidney adult,
+2022,transplants,Saskatchewan,Total,En bloc kidney adult,0
+2022,transplants,Manitoba,NDD,En bloc kidney adult,0
+2022,transplants,Manitoba,DCD,En bloc kidney adult,0
+2022,transplants,Manitoba,LR,En bloc kidney adult,
+2022,transplants,Manitoba,LUR,En bloc kidney adult,
+2022,transplants,Manitoba,Total,En bloc kidney adult,0
+2022,transplants,Ontario,NDD,En bloc kidney adult,2
+2022,transplants,Ontario,DCD,En bloc kidney adult,2
+2022,transplants,Ontario,LR,En bloc kidney adult,
+2022,transplants,Ontario,LUR,En bloc kidney adult,
+2022,transplants,Ontario,Total,En bloc kidney adult,4
+2022,transplants,Quebec,NDD,En bloc kidney adult,3
+2022,transplants,Quebec,DCD,En bloc kidney adult,0
+2022,transplants,Quebec,LR,En bloc kidney adult,
+2022,transplants,Quebec,LUR,En bloc kidney adult,
+2022,transplants,Quebec,Total,En bloc kidney adult,3
+2022,transplants,Nova Scotia,NDD,En bloc kidney adult,0
+2022,transplants,Nova Scotia,DCD,En bloc kidney adult,0
+2022,transplants,Nova Scotia,LR,En bloc kidney adult,
+2022,transplants,Nova Scotia,LUR,En bloc kidney adult,
+2022,transplants,Nova Scotia,Total,En bloc kidney adult,0
+2022,transplants,Canada,NDD,En bloc kidney adult,6
+2022,transplants,Canada,DCD,En bloc kidney adult,2
+2022,transplants,Canada,LR,En bloc kidney adult,
+2022,transplants,Canada,LUR,En bloc kidney adult,
+2022,transplants,Canada,Total,En bloc kidney adult,8
+2022,transplants,British Columbia,NDD,Liver single (whole or lobe) pediatric,0
+2022,transplants,British Columbia,DCD,Liver single (whole or lobe) pediatric,0
+2022,transplants,British Columbia,LR,Liver single (whole or lobe) pediatric,0
+2022,transplants,British Columbia,LUR,Liver single (whole or lobe) pediatric,0
+2022,transplants,British Columbia,Total,Liver single (whole or lobe) pediatric,0
+2022,transplants,Alberta,NDD,Liver single (whole or lobe) pediatric,6
+2022,transplants,Alberta,DCD,Liver single (whole or lobe) pediatric,1
+2022,transplants,Alberta,LR,Liver single (whole or lobe) pediatric,0
+2022,transplants,Alberta,LUR,Liver single (whole or lobe) pediatric,2
+2022,transplants,Alberta,Total,Liver single (whole or lobe) pediatric,9
+2022,transplants,Saskatchewan,NDD,Liver single (whole or lobe) pediatric,0
+2022,transplants,Saskatchewan,DCD,Liver single (whole or lobe) pediatric,0
+2022,transplants,Saskatchewan,LR,Liver single (whole or lobe) pediatric,0
+2022,transplants,Saskatchewan,LUR,Liver single (whole or lobe) pediatric,0
+2022,transplants,Saskatchewan,Total,Liver single (whole or lobe) pediatric,0
+2022,transplants,Manitoba,NDD,Liver single (whole or lobe) pediatric,0
+2022,transplants,Manitoba,DCD,Liver single (whole or lobe) pediatric,0
+2022,transplants,Manitoba,LR,Liver single (whole or lobe) pediatric,0
+2022,transplants,Manitoba,LUR,Liver single (whole or lobe) pediatric,0
+2022,transplants,Manitoba,Total,Liver single (whole or lobe) pediatric,0
+2022,transplants,Ontario,NDD,Liver single (whole or lobe) pediatric,7
+2022,transplants,Ontario,DCD,Liver single (whole or lobe) pediatric,0
+2022,transplants,Ontario,LR,Liver single (whole or lobe) pediatric,11
+2022,transplants,Ontario,LUR,Liver single (whole or lobe) pediatric,7
+2022,transplants,Ontario,Total,Liver single (whole or lobe) pediatric,25
+2022,transplants,Quebec,NDD,Liver single (whole or lobe) pediatric,7
+2022,transplants,Quebec,DCD,Liver single (whole or lobe) pediatric,0
+2022,transplants,Quebec,LR,Liver single (whole or lobe) pediatric,2
+2022,transplants,Quebec,LUR,Liver single (whole or lobe) pediatric,0
+2022,transplants,Quebec,Total,Liver single (whole or lobe) pediatric,9
+2022,transplants,Nova Scotia,NDD,Liver single (whole or lobe) pediatric,0
+2022,transplants,Nova Scotia,DCD,Liver single (whole or lobe) pediatric,0
+2022,transplants,Nova Scotia,LR,Liver single (whole or lobe) pediatric,0
+2022,transplants,Nova Scotia,LUR,Liver single (whole or lobe) pediatric,0
+2022,transplants,Nova Scotia,Total,Liver single (whole or lobe) pediatric,0
+2022,transplants,Canada,NDD,Liver single (whole or lobe) pediatric,20
+2022,transplants,Canada,DCD,Liver single (whole or lobe) pediatric,1
+2022,transplants,Canada,LR,Liver single (whole or lobe) pediatric,13
+2022,transplants,Canada,LUR,Liver single (whole or lobe) pediatric,9
+2022,transplants,Canada,Total,Liver single (whole or lobe) pediatric,43
+2022,transplants,British Columbia,NDD,Liver single (whole or lobe) adult,86
+2022,transplants,British Columbia,DCD,Liver single (whole or lobe) adult,13
+2022,transplants,British Columbia,LR,Liver single (whole or lobe) adult,0
+2022,transplants,British Columbia,LUR,Liver single (whole or lobe) adult,0
+2022,transplants,British Columbia,Total,Liver single (whole or lobe) adult,99
+2022,transplants,Alberta,NDD,Liver single (whole or lobe) adult,70
+2022,transplants,Alberta,DCD,Liver single (whole or lobe) adult,24
+2022,transplants,Alberta,LR,Liver single (whole or lobe) adult,1
+2022,transplants,Alberta,LUR,Liver single (whole or lobe) adult,2
+2022,transplants,Alberta,Total,Liver single (whole or lobe) adult,97
+2022,transplants,Saskatchewan,NDD,Liver single (whole or lobe) adult,0
+2022,transplants,Saskatchewan,DCD,Liver single (whole or lobe) adult,0
+2022,transplants,Saskatchewan,LR,Liver single (whole or lobe) adult,0
+2022,transplants,Saskatchewan,LUR,Liver single (whole or lobe) adult,0
+2022,transplants,Saskatchewan,Total,Liver single (whole or lobe) adult,0
+2022,transplants,Manitoba,NDD,Liver single (whole or lobe) adult,0
+2022,transplants,Manitoba,DCD,Liver single (whole or lobe) adult,0
+2022,transplants,Manitoba,LR,Liver single (whole or lobe) adult,0
+2022,transplants,Manitoba,LUR,Liver single (whole or lobe) adult,0
+2022,transplants,Manitoba,Total,Liver single (whole or lobe) adult,0
+2022,transplants,Ontario,NDD,Liver single (whole or lobe) adult,149
+2022,transplants,Ontario,DCD,Liver single (whole or lobe) adult,12
+2022,transplants,Ontario,LR,Liver single (whole or lobe) adult,43
+2022,transplants,Ontario,LUR,Liver single (whole or lobe) adult,23
+2022,transplants,Ontario,Total,Liver single (whole or lobe) adult,227
+2022,transplants,Quebec,NDD,Liver single (whole or lobe) adult,82
+2022,transplants,Quebec,DCD,Liver single (whole or lobe) adult,6
+2022,transplants,Quebec,LR,Liver single (whole or lobe) adult,0
+2022,transplants,Quebec,LUR,Liver single (whole or lobe) adult,0
+2022,transplants,Quebec,Total,Liver single (whole or lobe) adult,88
+2022,transplants,Nova Scotia,NDD,Liver single (whole or lobe) adult,21
+2022,transplants,Nova Scotia,DCD,Liver single (whole or lobe) adult,1
+2022,transplants,Nova Scotia,LR,Liver single (whole or lobe) adult,0
+2022,transplants,Nova Scotia,LUR,Liver single (whole or lobe) adult,0
+2022,transplants,Nova Scotia,Total,Liver single (whole or lobe) adult,22
+2022,transplants,Canada,NDD,Liver single (whole or lobe) adult,408
+2022,transplants,Canada,DCD,Liver single (whole or lobe) adult,56
+2022,transplants,Canada,LR,Liver single (whole or lobe) adult,44
+2022,transplants,Canada,LUR,Liver single (whole or lobe) adult,25
+2022,transplants,Canada,Total,Liver single (whole or lobe) adult,533
+2022,transplants,British Columbia,NDD,Liver split pediatric,0
+2022,transplants,British Columbia,DCD,Liver split pediatric,0
+2022,transplants,British Columbia,LR,Liver split pediatric,
+2022,transplants,British Columbia,LUR,Liver split pediatric,
+2022,transplants,British Columbia,Total,Liver split pediatric,0
+2022,transplants,Alberta,NDD,Liver split pediatric,0
+2022,transplants,Alberta,DCD,Liver split pediatric,1
+2022,transplants,Alberta,LR,Liver split pediatric,
+2022,transplants,Alberta,LUR,Liver split pediatric,
+2022,transplants,Alberta,Total,Liver split pediatric,1
+2022,transplants,Saskatchewan,NDD,Liver split pediatric,0
+2022,transplants,Saskatchewan,DCD,Liver split pediatric,0
+2022,transplants,Saskatchewan,LR,Liver split pediatric,
+2022,transplants,Saskatchewan,LUR,Liver split pediatric,
+2022,transplants,Saskatchewan,Total,Liver split pediatric,0
+2022,transplants,Manitoba,NDD,Liver split pediatric,0
+2022,transplants,Manitoba,DCD,Liver split pediatric,0
+2022,transplants,Manitoba,LR,Liver split pediatric,
+2022,transplants,Manitoba,LUR,Liver split pediatric,
+2022,transplants,Manitoba,Total,Liver split pediatric,0
+2022,transplants,Ontario,NDD,Liver split pediatric,1
+2022,transplants,Ontario,DCD,Liver split pediatric,0
+2022,transplants,Ontario,LR,Liver split pediatric,
+2022,transplants,Ontario,LUR,Liver split pediatric,
+2022,transplants,Ontario,Total,Liver split pediatric,1
+2022,transplants,Quebec,NDD,Liver split pediatric,0
+2022,transplants,Quebec,DCD,Liver split pediatric,0
+2022,transplants,Quebec,LR,Liver split pediatric,
+2022,transplants,Quebec,LUR,Liver split pediatric,
+2022,transplants,Quebec,Total,Liver split pediatric,0
+2022,transplants,Nova Scotia,NDD,Liver split pediatric,0
+2022,transplants,Nova Scotia,DCD,Liver split pediatric,0
+2022,transplants,Nova Scotia,LR,Liver split pediatric,
+2022,transplants,Nova Scotia,LUR,Liver split pediatric,
+2022,transplants,Nova Scotia,Total,Liver split pediatric,0
+2022,transplants,Canada,NDD,Liver split pediatric,1
+2022,transplants,Canada,DCD,Liver split pediatric,1
+2022,transplants,Canada,LR,Liver split pediatric,
+2022,transplants,Canada,LUR,Liver split pediatric,
+2022,transplants,Canada,Total,Liver split pediatric,2
+2022,transplants,British Columbia,NDD,Liver split adult,0
+2022,transplants,British Columbia,DCD,Liver split adult,0
+2022,transplants,British Columbia,LR,Liver split adult,
+2022,transplants,British Columbia,LUR,Liver split adult,
+2022,transplants,British Columbia,Total,Liver split adult,0
+2022,transplants,Alberta,NDD,Liver split adult,0
+2022,transplants,Alberta,DCD,Liver split adult,1
+2022,transplants,Alberta,LR,Liver split adult,
+2022,transplants,Alberta,LUR,Liver split adult,
+2022,transplants,Alberta,Total,Liver split adult,1
+2022,transplants,Saskatchewan,NDD,Liver split adult,0
+2022,transplants,Saskatchewan,DCD,Liver split adult,0
+2022,transplants,Saskatchewan,LR,Liver split adult,
+2022,transplants,Saskatchewan,LUR,Liver split adult,
+2022,transplants,Saskatchewan,Total,Liver split adult,0
+2022,transplants,Manitoba,NDD,Liver split adult,0
+2022,transplants,Manitoba,DCD,Liver split adult,0
+2022,transplants,Manitoba,LR,Liver split adult,
+2022,transplants,Manitoba,LUR,Liver split adult,
+2022,transplants,Manitoba,Total,Liver split adult,0
+2022,transplants,Ontario,NDD,Liver split adult,1
+2022,transplants,Ontario,DCD,Liver split adult,0
+2022,transplants,Ontario,LR,Liver split adult,
+2022,transplants,Ontario,LUR,Liver split adult,
+2022,transplants,Ontario,Total,Liver split adult,1
+2022,transplants,Quebec,NDD,Liver split adult,0
+2022,transplants,Quebec,DCD,Liver split adult,0
+2022,transplants,Quebec,LR,Liver split adult,
+2022,transplants,Quebec,LUR,Liver split adult,
+2022,transplants,Quebec,Total,Liver split adult,0
+2022,transplants,Nova Scotia,NDD,Liver split adult,0
+2022,transplants,Nova Scotia,DCD,Liver split adult,0
+2022,transplants,Nova Scotia,LR,Liver split adult,
+2022,transplants,Nova Scotia,LUR,Liver split adult,
+2022,transplants,Nova Scotia,Total,Liver split adult,0
+2022,transplants,Canada,NDD,Liver split adult,1
+2022,transplants,Canada,DCD,Liver split adult,1
+2022,transplants,Canada,LR,Liver split adult,
+2022,transplants,Canada,LUR,Liver split adult,
+2022,transplants,Canada,Total,Liver split adult,2
+2022,transplants,British Columbia,NDD,Heart pediatric,1
+2022,transplants,British Columbia,DCD,Heart pediatric,0
+2022,transplants,British Columbia,LR,Heart pediatric,
+2022,transplants,British Columbia,LUR,Heart pediatric,
+2022,transplants,British Columbia,Total,Heart pediatric,1
+2022,transplants,Alberta,NDD,Heart pediatric,7
+2022,transplants,Alberta,DCD,Heart pediatric,0
+2022,transplants,Alberta,LR,Heart pediatric,
+2022,transplants,Alberta,LUR,Heart pediatric,
+2022,transplants,Alberta,Total,Heart pediatric,7
+2022,transplants,Saskatchewan,NDD,Heart pediatric,0
+2022,transplants,Saskatchewan,DCD,Heart pediatric,0
+2022,transplants,Saskatchewan,LR,Heart pediatric,
+2022,transplants,Saskatchewan,LUR,Heart pediatric,
+2022,transplants,Saskatchewan,Total,Heart pediatric,0
+2022,transplants,Manitoba,NDD,Heart pediatric,0
+2022,transplants,Manitoba,DCD,Heart pediatric,0
+2022,transplants,Manitoba,LR,Heart pediatric,
+2022,transplants,Manitoba,LUR,Heart pediatric,
+2022,transplants,Manitoba,Total,Heart pediatric,0
+2022,transplants,Ontario,NDD,Heart pediatric,12
+2022,transplants,Ontario,DCD,Heart pediatric,0
+2022,transplants,Ontario,LR,Heart pediatric,
+2022,transplants,Ontario,LUR,Heart pediatric,
+2022,transplants,Ontario,Total,Heart pediatric,12
+2022,transplants,Quebec,NDD,Heart pediatric,5
+2022,transplants,Quebec,DCD,Heart pediatric,0
+2022,transplants,Quebec,LR,Heart pediatric,
+2022,transplants,Quebec,LUR,Heart pediatric,
+2022,transplants,Quebec,Total,Heart pediatric,5
+2022,transplants,Nova Scotia,NDD,Heart pediatric,0
+2022,transplants,Nova Scotia,DCD,Heart pediatric,0
+2022,transplants,Nova Scotia,LR,Heart pediatric,
+2022,transplants,Nova Scotia,LUR,Heart pediatric,
+2022,transplants,Nova Scotia,Total,Heart pediatric,0
+2022,transplants,Canada,NDD,Heart pediatric,25
+2022,transplants,Canada,DCD,Heart pediatric,0
+2022,transplants,Canada,LR,Heart pediatric,
+2022,transplants,Canada,LUR,Heart pediatric,
+2022,transplants,Canada,Total,Heart pediatric,25
+2022,transplants,British Columbia,NDD,Heart adult,23
+2022,transplants,British Columbia,DCD,Heart adult,0
+2022,transplants,British Columbia,LR,Heart adult,
+2022,transplants,British Columbia,LUR,Heart adult,
+2022,transplants,British Columbia,Total,Heart adult,23
+2022,transplants,Alberta,NDD,Heart adult,21
+2022,transplants,Alberta,DCD,Heart adult,0
+2022,transplants,Alberta,LR,Heart adult,
+2022,transplants,Alberta,LUR,Heart adult,
+2022,transplants,Alberta,Total,Heart adult,21
+2022,transplants,Saskatchewan,NDD,Heart adult,0
+2022,transplants,Saskatchewan,DCD,Heart adult,0
+2022,transplants,Saskatchewan,LR,Heart adult,
+2022,transplants,Saskatchewan,LUR,Heart adult,
+2022,transplants,Saskatchewan,Total,Heart adult,0
+2022,transplants,Manitoba,NDD,Heart adult,0
+2022,transplants,Manitoba,DCD,Heart adult,0
+2022,transplants,Manitoba,LR,Heart adult,
+2022,transplants,Manitoba,LUR,Heart adult,
+2022,transplants,Manitoba,Total,Heart adult,0
+2022,transplants,Ontario,NDD,Heart adult,42
+2022,transplants,Ontario,DCD,Heart adult,0
+2022,transplants,Ontario,LR,Heart adult,
+2022,transplants,Ontario,LUR,Heart adult,
+2022,transplants,Ontario,Total,Heart adult,42
+2022,transplants,Quebec,NDD,Heart adult,33
+2022,transplants,Quebec,DCD,Heart adult,0
+2022,transplants,Quebec,LR,Heart adult,
+2022,transplants,Quebec,LUR,Heart adult,
+2022,transplants,Quebec,Total,Heart adult,33
+2022,transplants,Nova Scotia,NDD,Heart adult,6
+2022,transplants,Nova Scotia,DCD,Heart adult,0
+2022,transplants,Nova Scotia,LR,Heart adult,
+2022,transplants,Nova Scotia,LUR,Heart adult,
+2022,transplants,Nova Scotia,Total,Heart adult,6
+2022,transplants,Canada,NDD,Heart adult,125
+2022,transplants,Canada,DCD,Heart adult,0
+2022,transplants,Canada,LR,Heart adult,
+2022,transplants,Canada,LUR,Heart adult,
+2022,transplants,Canada,Total,Heart adult,125
+2022,transplants,British Columbia,NDD,Lung single pediatric,0
+2022,transplants,British Columbia,DCD,Lung single pediatric,0
+2022,transplants,British Columbia,LR,Lung single pediatric,0
+2022,transplants,British Columbia,LUR,Lung single pediatric,0
+2022,transplants,British Columbia,Total,Lung single pediatric,0
+2022,transplants,Alberta,NDD,Lung single pediatric,0
+2022,transplants,Alberta,DCD,Lung single pediatric,0
+2022,transplants,Alberta,LR,Lung single pediatric,0
+2022,transplants,Alberta,LUR,Lung single pediatric,0
+2022,transplants,Alberta,Total,Lung single pediatric,0
+2022,transplants,Saskatchewan,NDD,Lung single pediatric,0
+2022,transplants,Saskatchewan,DCD,Lung single pediatric,0
+2022,transplants,Saskatchewan,LR,Lung single pediatric,0
+2022,transplants,Saskatchewan,LUR,Lung single pediatric,0
+2022,transplants,Saskatchewan,Total,Lung single pediatric,0
+2022,transplants,Manitoba,NDD,Lung single pediatric,0
+2022,transplants,Manitoba,DCD,Lung single pediatric,0
+2022,transplants,Manitoba,LR,Lung single pediatric,0
+2022,transplants,Manitoba,LUR,Lung single pediatric,0
+2022,transplants,Manitoba,Total,Lung single pediatric,0
+2022,transplants,Ontario,NDD,Lung single pediatric,0
+2022,transplants,Ontario,DCD,Lung single pediatric,0
+2022,transplants,Ontario,LR,Lung single pediatric,0
+2022,transplants,Ontario,LUR,Lung single pediatric,0
+2022,transplants,Ontario,Total,Lung single pediatric,0
+2022,transplants,Quebec,NDD,Lung single pediatric,0
+2022,transplants,Quebec,DCD,Lung single pediatric,0
+2022,transplants,Quebec,LR,Lung single pediatric,0
+2022,transplants,Quebec,LUR,Lung single pediatric,0
+2022,transplants,Quebec,Total,Lung single pediatric,0
+2022,transplants,Nova Scotia,NDD,Lung single pediatric,0
+2022,transplants,Nova Scotia,DCD,Lung single pediatric,0
+2022,transplants,Nova Scotia,LR,Lung single pediatric,0
+2022,transplants,Nova Scotia,LUR,Lung single pediatric,0
+2022,transplants,Nova Scotia,Total,Lung single pediatric,0
+2022,transplants,Canada,NDD,Lung single pediatric,0
+2022,transplants,Canada,DCD,Lung single pediatric,0
+2022,transplants,Canada,LR,Lung single pediatric,0
+2022,transplants,Canada,LUR,Lung single pediatric,0
+2022,transplants,Canada,Total,Lung single pediatric,0
+2022,transplants,British Columbia,NDD,Lung single adult,0
+2022,transplants,British Columbia,DCD,Lung single adult,0
+2022,transplants,British Columbia,LR,Lung single adult,0
+2022,transplants,British Columbia,LUR,Lung single adult,0
+2022,transplants,British Columbia,Total,Lung single adult,0
+2022,transplants,Alberta,NDD,Lung single adult,0
+2022,transplants,Alberta,DCD,Lung single adult,0
+2022,transplants,Alberta,LR,Lung single adult,0
+2022,transplants,Alberta,LUR,Lung single adult,0
+2022,transplants,Alberta,Total,Lung single adult,0
+2022,transplants,Saskatchewan,NDD,Lung single adult,0
+2022,transplants,Saskatchewan,DCD,Lung single adult,0
+2022,transplants,Saskatchewan,LR,Lung single adult,0
+2022,transplants,Saskatchewan,LUR,Lung single adult,0
+2022,transplants,Saskatchewan,Total,Lung single adult,0
+2022,transplants,Manitoba,NDD,Lung single adult,0
+2022,transplants,Manitoba,DCD,Lung single adult,0
+2022,transplants,Manitoba,LR,Lung single adult,0
+2022,transplants,Manitoba,LUR,Lung single adult,0
+2022,transplants,Manitoba,Total,Lung single adult,0
+2022,transplants,Ontario,NDD,Lung single adult,12
+2022,transplants,Ontario,DCD,Lung single adult,4
+2022,transplants,Ontario,LR,Lung single adult,0
+2022,transplants,Ontario,LUR,Lung single adult,0
+2022,transplants,Ontario,Total,Lung single adult,16
+2022,transplants,Quebec,NDD,Lung single adult,2
+2022,transplants,Quebec,DCD,Lung single adult,0
+2022,transplants,Quebec,LR,Lung single adult,0
+2022,transplants,Quebec,LUR,Lung single adult,0
+2022,transplants,Quebec,Total,Lung single adult,2
+2022,transplants,Nova Scotia,NDD,Lung single adult,0
+2022,transplants,Nova Scotia,DCD,Lung single adult,0
+2022,transplants,Nova Scotia,LR,Lung single adult,0
+2022,transplants,Nova Scotia,LUR,Lung single adult,0
+2022,transplants,Nova Scotia,Total,Lung single adult,0
+2022,transplants,Canada,NDD,Lung single adult,14
+2022,transplants,Canada,DCD,Lung single adult,4
+2022,transplants,Canada,LR,Lung single adult,0
+2022,transplants,Canada,LUR,Lung single adult,0
+2022,transplants,Canada,Total,Lung single adult,18
+2022,transplants,British Columbia,NDD,Lung bilateral pediatric,0
+2022,transplants,British Columbia,DCD,Lung bilateral pediatric,0
+2022,transplants,British Columbia,LR,Lung bilateral pediatric,0
+2022,transplants,British Columbia,LUR,Lung bilateral pediatric,0
+2022,transplants,British Columbia,Total,Lung bilateral pediatric,0
+2022,transplants,Alberta,NDD,Lung bilateral pediatric,1
+2022,transplants,Alberta,DCD,Lung bilateral pediatric,0
+2022,transplants,Alberta,LR,Lung bilateral pediatric,0
+2022,transplants,Alberta,LUR,Lung bilateral pediatric,0
+2022,transplants,Alberta,Total,Lung bilateral pediatric,1
+2022,transplants,Saskatchewan,NDD,Lung bilateral pediatric,0
+2022,transplants,Saskatchewan,DCD,Lung bilateral pediatric,0
+2022,transplants,Saskatchewan,LR,Lung bilateral pediatric,0
+2022,transplants,Saskatchewan,LUR,Lung bilateral pediatric,0
+2022,transplants,Saskatchewan,Total,Lung bilateral pediatric,0
+2022,transplants,Manitoba,NDD,Lung bilateral pediatric,0
+2022,transplants,Manitoba,DCD,Lung bilateral pediatric,0
+2022,transplants,Manitoba,LR,Lung bilateral pediatric,0
+2022,transplants,Manitoba,LUR,Lung bilateral pediatric,0
+2022,transplants,Manitoba,Total,Lung bilateral pediatric,0
+2022,transplants,Ontario,NDD,Lung bilateral pediatric,1
+2022,transplants,Ontario,DCD,Lung bilateral pediatric,0
+2022,transplants,Ontario,LR,Lung bilateral pediatric,0
+2022,transplants,Ontario,LUR,Lung bilateral pediatric,0
+2022,transplants,Ontario,Total,Lung bilateral pediatric,1
+2022,transplants,Quebec,NDD,Lung bilateral pediatric,0
+2022,transplants,Quebec,DCD,Lung bilateral pediatric,0
+2022,transplants,Quebec,LR,Lung bilateral pediatric,0
+2022,transplants,Quebec,LUR,Lung bilateral pediatric,0
+2022,transplants,Quebec,Total,Lung bilateral pediatric,0
+2022,transplants,Nova Scotia,NDD,Lung bilateral pediatric,0
+2022,transplants,Nova Scotia,DCD,Lung bilateral pediatric,0
+2022,transplants,Nova Scotia,LR,Lung bilateral pediatric,0
+2022,transplants,Nova Scotia,LUR,Lung bilateral pediatric,0
+2022,transplants,Nova Scotia,Total,Lung bilateral pediatric,0
+2022,transplants,Canada,NDD,Lung bilateral pediatric,2
+2022,transplants,Canada,DCD,Lung bilateral pediatric,0
+2022,transplants,Canada,LR,Lung bilateral pediatric,0
+2022,transplants,Canada,LUR,Lung bilateral pediatric,0
+2022,transplants,Canada,Total,Lung bilateral pediatric,2
+2022,transplants,British Columbia,NDD,Lung bilateral adult,40
+2022,transplants,British Columbia,DCD,Lung bilateral adult,14
+2022,transplants,British Columbia,LR,Lung bilateral adult,0
+2022,transplants,British Columbia,LUR,Lung bilateral adult,0
+2022,transplants,British Columbia,Total,Lung bilateral adult,54
+2022,transplants,Alberta,NDD,Lung bilateral adult,43
+2022,transplants,Alberta,DCD,Lung bilateral adult,10
+2022,transplants,Alberta,LR,Lung bilateral adult,0
+2022,transplants,Alberta,LUR,Lung bilateral adult,0
+2022,transplants,Alberta,Total,Lung bilateral adult,53
+2022,transplants,Saskatchewan,NDD,Lung bilateral adult,0
+2022,transplants,Saskatchewan,DCD,Lung bilateral adult,0
+2022,transplants,Saskatchewan,LR,Lung bilateral adult,0
+2022,transplants,Saskatchewan,LUR,Lung bilateral adult,0
+2022,transplants,Saskatchewan,Total,Lung bilateral adult,0
+2022,transplants,Manitoba,NDD,Lung bilateral adult,0
+2022,transplants,Manitoba,DCD,Lung bilateral adult,0
+2022,transplants,Manitoba,LR,Lung bilateral adult,0
+2022,transplants,Manitoba,LUR,Lung bilateral adult,0
+2022,transplants,Manitoba,Total,Lung bilateral adult,0
+2022,transplants,Ontario,NDD,Lung bilateral adult,86
+2022,transplants,Ontario,DCD,Lung bilateral adult,62
+2022,transplants,Ontario,LR,Lung bilateral adult,0
+2022,transplants,Ontario,LUR,Lung bilateral adult,0
+2022,transplants,Ontario,Total,Lung bilateral adult,148
+2022,transplants,Quebec,NDD,Lung bilateral adult,53
+2022,transplants,Quebec,DCD,Lung bilateral adult,23
+2022,transplants,Quebec,LR,Lung bilateral adult,0
+2022,transplants,Quebec,LUR,Lung bilateral adult,0
+2022,transplants,Quebec,Total,Lung bilateral adult,76
+2022,transplants,Nova Scotia,NDD,Lung bilateral adult,0
+2022,transplants,Nova Scotia,DCD,Lung bilateral adult,0
+2022,transplants,Nova Scotia,LR,Lung bilateral adult,0
+2022,transplants,Nova Scotia,LUR,Lung bilateral adult,0
+2022,transplants,Nova Scotia,Total,Lung bilateral adult,0
+2022,transplants,Canada,NDD,Lung bilateral adult,222
+2022,transplants,Canada,DCD,Lung bilateral adult,109
+2022,transplants,Canada,LR,Lung bilateral adult,0
+2022,transplants,Canada,LUR,Lung bilateral adult,0
+2022,transplants,Canada,Total,Lung bilateral adult,331
+2022,transplants,British Columbia,NDD,Intestine pediatric,0
+2022,transplants,British Columbia,DCD,Intestine pediatric,0
+2022,transplants,British Columbia,LR,Intestine pediatric,0
+2022,transplants,British Columbia,LUR,Intestine pediatric,0
+2022,transplants,British Columbia,Total,Intestine pediatric,0
+2022,transplants,Alberta,NDD,Intestine pediatric,0
+2022,transplants,Alberta,DCD,Intestine pediatric,0
+2022,transplants,Alberta,LR,Intestine pediatric,0
+2022,transplants,Alberta,LUR,Intestine pediatric,0
+2022,transplants,Alberta,Total,Intestine pediatric,0
+2022,transplants,Saskatchewan,NDD,Intestine pediatric,0
+2022,transplants,Saskatchewan,DCD,Intestine pediatric,0
+2022,transplants,Saskatchewan,LR,Intestine pediatric,0
+2022,transplants,Saskatchewan,LUR,Intestine pediatric,0
+2022,transplants,Saskatchewan,Total,Intestine pediatric,0
+2022,transplants,Manitoba,NDD,Intestine pediatric,0
+2022,transplants,Manitoba,DCD,Intestine pediatric,0
+2022,transplants,Manitoba,LR,Intestine pediatric,0
+2022,transplants,Manitoba,LUR,Intestine pediatric,0
+2022,transplants,Manitoba,Total,Intestine pediatric,0
+2022,transplants,Ontario,NDD,Intestine pediatric,0
+2022,transplants,Ontario,DCD,Intestine pediatric,0
+2022,transplants,Ontario,LR,Intestine pediatric,0
+2022,transplants,Ontario,LUR,Intestine pediatric,0
+2022,transplants,Ontario,Total,Intestine pediatric,0
+2022,transplants,Quebec,NDD,Intestine pediatric,0
+2022,transplants,Quebec,DCD,Intestine pediatric,0
+2022,transplants,Quebec,LR,Intestine pediatric,0
+2022,transplants,Quebec,LUR,Intestine pediatric,0
+2022,transplants,Quebec,Total,Intestine pediatric,0
+2022,transplants,Nova Scotia,NDD,Intestine pediatric,0
+2022,transplants,Nova Scotia,DCD,Intestine pediatric,0
+2022,transplants,Nova Scotia,LR,Intestine pediatric,0
+2022,transplants,Nova Scotia,LUR,Intestine pediatric,0
+2022,transplants,Nova Scotia,Total,Intestine pediatric,0
+2022,transplants,Canada,NDD,Intestine pediatric,0
+2022,transplants,Canada,DCD,Intestine pediatric,0
+2022,transplants,Canada,LR,Intestine pediatric,0
+2022,transplants,Canada,LUR,Intestine pediatric,0
+2022,transplants,Canada,Total,Intestine pediatric,0
+2022,transplants,British Columbia,NDD,Intestine adult,0
+2022,transplants,British Columbia,DCD,Intestine adult,0
+2022,transplants,British Columbia,LR,Intestine adult,0
+2022,transplants,British Columbia,LUR,Intestine adult,0
+2022,transplants,British Columbia,Total,Intestine adult,0
+2022,transplants,Alberta,NDD,Intestine adult,0
+2022,transplants,Alberta,DCD,Intestine adult,0
+2022,transplants,Alberta,LR,Intestine adult,0
+2022,transplants,Alberta,LUR,Intestine adult,0
+2022,transplants,Alberta,Total,Intestine adult,0
+2022,transplants,Saskatchewan,NDD,Intestine adult,0
+2022,transplants,Saskatchewan,DCD,Intestine adult,0
+2022,transplants,Saskatchewan,LR,Intestine adult,0
+2022,transplants,Saskatchewan,LUR,Intestine adult,0
+2022,transplants,Saskatchewan,Total,Intestine adult,0
+2022,transplants,Manitoba,NDD,Intestine adult,0
+2022,transplants,Manitoba,DCD,Intestine adult,0
+2022,transplants,Manitoba,LR,Intestine adult,0
+2022,transplants,Manitoba,LUR,Intestine adult,0
+2022,transplants,Manitoba,Total,Intestine adult,0
+2022,transplants,Ontario,NDD,Intestine adult,0
+2022,transplants,Ontario,DCD,Intestine adult,0
+2022,transplants,Ontario,LR,Intestine adult,0
+2022,transplants,Ontario,LUR,Intestine adult,0
+2022,transplants,Ontario,Total,Intestine adult,0
+2022,transplants,Quebec,NDD,Intestine adult,0
+2022,transplants,Quebec,DCD,Intestine adult,0
+2022,transplants,Quebec,LR,Intestine adult,0
+2022,transplants,Quebec,LUR,Intestine adult,0
+2022,transplants,Quebec,Total,Intestine adult,0
+2022,transplants,Nova Scotia,NDD,Intestine adult,0
+2022,transplants,Nova Scotia,DCD,Intestine adult,0
+2022,transplants,Nova Scotia,LR,Intestine adult,0
+2022,transplants,Nova Scotia,LUR,Intestine adult,0
+2022,transplants,Nova Scotia,Total,Intestine adult,0
+2022,transplants,Canada,NDD,Intestine adult,0
+2022,transplants,Canada,DCD,Intestine adult,0
+2022,transplants,Canada,LR,Intestine adult,0
+2022,transplants,Canada,LUR,Intestine adult,0
+2022,transplants,Canada,Total,Intestine adult,0
+2022,transplants,British Columbia,NDD,Pancreas whole,0
+2022,transplants,British Columbia,DCD,Pancreas whole,0
+2022,transplants,British Columbia,LR,Pancreas whole,
+2022,transplants,British Columbia,LUR,Pancreas whole,
+2022,transplants,British Columbia,Total,Pancreas whole,0
+2022,transplants,Alberta,NDD,Pancreas whole,4
+2022,transplants,Alberta,DCD,Pancreas whole,0
+2022,transplants,Alberta,LR,Pancreas whole,
+2022,transplants,Alberta,LUR,Pancreas whole,
+2022,transplants,Alberta,Total,Pancreas whole,4
+2022,transplants,Saskatchewan,NDD,Pancreas whole,0
+2022,transplants,Saskatchewan,DCD,Pancreas whole,0
+2022,transplants,Saskatchewan,LR,Pancreas whole,
+2022,transplants,Saskatchewan,LUR,Pancreas whole,
+2022,transplants,Saskatchewan,Total,Pancreas whole,0
+2022,transplants,Manitoba,NDD,Pancreas whole,0
+2022,transplants,Manitoba,DCD,Pancreas whole,0
+2022,transplants,Manitoba,LR,Pancreas whole,
+2022,transplants,Manitoba,LUR,Pancreas whole,
+2022,transplants,Manitoba,Total,Pancreas whole,0
+2022,transplants,Ontario,NDD,Pancreas whole,7
+2022,transplants,Ontario,DCD,Pancreas whole,0
+2022,transplants,Ontario,LR,Pancreas whole,
+2022,transplants,Ontario,LUR,Pancreas whole,
+2022,transplants,Ontario,Total,Pancreas whole,7
+2022,transplants,Quebec,NDD,Pancreas whole,0
+2022,transplants,Quebec,DCD,Pancreas whole,0
+2022,transplants,Quebec,LR,Pancreas whole,
+2022,transplants,Quebec,LUR,Pancreas whole,
+2022,transplants,Quebec,Total,Pancreas whole,0
+2022,transplants,Nova Scotia,NDD,Pancreas whole,0
+2022,transplants,Nova Scotia,DCD,Pancreas whole,0
+2022,transplants,Nova Scotia,LR,Pancreas whole,
+2022,transplants,Nova Scotia,LUR,Pancreas whole,
+2022,transplants,Nova Scotia,Total,Pancreas whole,0
+2022,transplants,Canada,NDD,Pancreas whole,11
+2022,transplants,Canada,DCD,Pancreas whole,0
+2022,transplants,Canada,LR,Pancreas whole,
+2022,transplants,Canada,LUR,Pancreas whole,
+2022,transplants,Canada,Total,Pancreas whole,11
+2022,transplants,British Columbia,NDD,Pancreas islet,0
+2022,transplants,British Columbia,DCD,Pancreas islet,0
+2022,transplants,British Columbia,LR,Pancreas islet,0
+2022,transplants,British Columbia,LUR,Pancreas islet,0
+2022,transplants,British Columbia,Total,Pancreas islet,0
+2022,transplants,Alberta,NDD,Pancreas islet,28
+2022,transplants,Alberta,DCD,Pancreas islet,2
+2022,transplants,Alberta,LR,Pancreas islet,0
+2022,transplants,Alberta,LUR,Pancreas islet,0
+2022,transplants,Alberta,Total,Pancreas islet,30
+2022,transplants,Saskatchewan,NDD,Pancreas islet,0
+2022,transplants,Saskatchewan,DCD,Pancreas islet,0
+2022,transplants,Saskatchewan,LR,Pancreas islet,0
+2022,transplants,Saskatchewan,LUR,Pancreas islet,0
+2022,transplants,Saskatchewan,Total,Pancreas islet,0
+2022,transplants,Manitoba,NDD,Pancreas islet,0
+2022,transplants,Manitoba,DCD,Pancreas islet,0
+2022,transplants,Manitoba,LR,Pancreas islet,0
+2022,transplants,Manitoba,LUR,Pancreas islet,0
+2022,transplants,Manitoba,Total,Pancreas islet,0
+2022,transplants,Ontario,NDD,Pancreas islet,3
+2022,transplants,Ontario,DCD,Pancreas islet,0
+2022,transplants,Ontario,LR,Pancreas islet,0
+2022,transplants,Ontario,LUR,Pancreas islet,0
+2022,transplants,Ontario,Total,Pancreas islet,3
+2022,transplants,Quebec,NDD,Pancreas islet,2
+2022,transplants,Quebec,DCD,Pancreas islet,0
+2022,transplants,Quebec,LR,Pancreas islet,0
+2022,transplants,Quebec,LUR,Pancreas islet,0
+2022,transplants,Quebec,Total,Pancreas islet,2
+2022,transplants,Nova Scotia,NDD,Pancreas islet,0
+2022,transplants,Nova Scotia,DCD,Pancreas islet,0
+2022,transplants,Nova Scotia,LR,Pancreas islet,0
+2022,transplants,Nova Scotia,LUR,Pancreas islet,0
+2022,transplants,Nova Scotia,Total,Pancreas islet,0
+2022,transplants,Canada,NDD,Pancreas islet,33
+2022,transplants,Canada,DCD,Pancreas islet,2
+2022,transplants,Canada,LR,Pancreas islet,0
+2022,transplants,Canada,LUR,Pancreas islet,0
+2022,transplants,Canada,Total,Pancreas islet,35
+2022,transplants,British Columbia,NDD,Pancreas auto-islet,
+2022,transplants,British Columbia,DCD,Pancreas auto-islet,
+2022,transplants,British Columbia,LR,Pancreas auto-islet,
+2022,transplants,British Columbia,LUR,Pancreas auto-islet,
+2022,transplants,British Columbia,Total,Pancreas auto-islet,0
+2022,transplants,Alberta,NDD,Pancreas auto-islet,
+2022,transplants,Alberta,DCD,Pancreas auto-islet,
+2022,transplants,Alberta,LR,Pancreas auto-islet,
+2022,transplants,Alberta,LUR,Pancreas auto-islet,
+2022,transplants,Alberta,Total,Pancreas auto-islet,4
+2022,transplants,Saskatchewan,NDD,Pancreas auto-islet,
+2022,transplants,Saskatchewan,DCD,Pancreas auto-islet,
+2022,transplants,Saskatchewan,LR,Pancreas auto-islet,
+2022,transplants,Saskatchewan,LUR,Pancreas auto-islet,
+2022,transplants,Saskatchewan,Total,Pancreas auto-islet,0
+2022,transplants,Manitoba,NDD,Pancreas auto-islet,
+2022,transplants,Manitoba,DCD,Pancreas auto-islet,
+2022,transplants,Manitoba,LR,Pancreas auto-islet,
+2022,transplants,Manitoba,LUR,Pancreas auto-islet,
+2022,transplants,Manitoba,Total,Pancreas auto-islet,0
+2022,transplants,Ontario,NDD,Pancreas auto-islet,
+2022,transplants,Ontario,DCD,Pancreas auto-islet,
+2022,transplants,Ontario,LR,Pancreas auto-islet,
+2022,transplants,Ontario,LUR,Pancreas auto-islet,
+2022,transplants,Ontario,Total,Pancreas auto-islet,0
+2022,transplants,Quebec,NDD,Pancreas auto-islet,
+2022,transplants,Quebec,DCD,Pancreas auto-islet,
+2022,transplants,Quebec,LR,Pancreas auto-islet,
+2022,transplants,Quebec,LUR,Pancreas auto-islet,
+2022,transplants,Quebec,Total,Pancreas auto-islet,0
+2022,transplants,Nova Scotia,NDD,Pancreas auto-islet,
+2022,transplants,Nova Scotia,DCD,Pancreas auto-islet,
+2022,transplants,Nova Scotia,LR,Pancreas auto-islet,
+2022,transplants,Nova Scotia,LUR,Pancreas auto-islet,
+2022,transplants,Nova Scotia,Total,Pancreas auto-islet,0
+2022,transplants,Canada,NDD,Pancreas auto-islet,
+2022,transplants,Canada,DCD,Pancreas auto-islet,
+2022,transplants,Canada,LR,Pancreas auto-islet,
+2022,transplants,Canada,LUR,Pancreas auto-islet,
+2022,transplants,Canada,Total,Pancreas auto-islet,4
+2022,transplants,British Columbia,NDD,Pancreas segment,0
+2022,transplants,British Columbia,DCD,Pancreas segment,0
+2022,transplants,British Columbia,LR,Pancreas segment,0
+2022,transplants,British Columbia,LUR,Pancreas segment,0
+2022,transplants,British Columbia,Total,Pancreas segment,0
+2022,transplants,Alberta,NDD,Pancreas segment,0
+2022,transplants,Alberta,DCD,Pancreas segment,0
+2022,transplants,Alberta,LR,Pancreas segment,0
+2022,transplants,Alberta,LUR,Pancreas segment,0
+2022,transplants,Alberta,Total,Pancreas segment,0
+2022,transplants,Saskatchewan,NDD,Pancreas segment,0
+2022,transplants,Saskatchewan,DCD,Pancreas segment,0
+2022,transplants,Saskatchewan,LR,Pancreas segment,0
+2022,transplants,Saskatchewan,LUR,Pancreas segment,0
+2022,transplants,Saskatchewan,Total,Pancreas segment,0
+2022,transplants,Manitoba,NDD,Pancreas segment,0
+2022,transplants,Manitoba,DCD,Pancreas segment,0
+2022,transplants,Manitoba,LR,Pancreas segment,0
+2022,transplants,Manitoba,LUR,Pancreas segment,0
+2022,transplants,Manitoba,Total,Pancreas segment,0
+2022,transplants,Ontario,NDD,Pancreas segment,0
+2022,transplants,Ontario,DCD,Pancreas segment,0
+2022,transplants,Ontario,LR,Pancreas segment,0
+2022,transplants,Ontario,LUR,Pancreas segment,0
+2022,transplants,Ontario,Total,Pancreas segment,0
+2022,transplants,Quebec,NDD,Pancreas segment,0
+2022,transplants,Quebec,DCD,Pancreas segment,0
+2022,transplants,Quebec,LR,Pancreas segment,0
+2022,transplants,Quebec,LUR,Pancreas segment,0
+2022,transplants,Quebec,Total,Pancreas segment,0
+2022,transplants,Nova Scotia,NDD,Pancreas segment,0
+2022,transplants,Nova Scotia,DCD,Pancreas segment,0
+2022,transplants,Nova Scotia,LR,Pancreas segment,0
+2022,transplants,Nova Scotia,LUR,Pancreas segment,0
+2022,transplants,Nova Scotia,Total,Pancreas segment,0
+2022,transplants,Canada,NDD,Pancreas segment,0
+2022,transplants,Canada,DCD,Pancreas segment,0
+2022,transplants,Canada,LR,Pancreas segment,0
+2022,transplants,Canada,LUR,Pancreas segment,0
+2022,transplants,Canada,Total,Pancreas segment,0
+2022,transplants,British Columbia,NDD,Combination transplants,5
+2022,transplants,British Columbia,DCD,Combination transplants,0
+2022,transplants,British Columbia,LR,Combination transplants,
+2022,transplants,British Columbia,LUR,Combination transplants,
+2022,transplants,British Columbia,Total,Combination transplants,5
+2022,transplants,Alberta,NDD,Combination transplants,11
+2022,transplants,Alberta,DCD,Combination transplants,0
+2022,transplants,Alberta,LR,Combination transplants,
+2022,transplants,Alberta,LUR,Combination transplants,
+2022,transplants,Alberta,Total,Combination transplants,11
+2022,transplants,Saskatchewan,NDD,Combination transplants,0
+2022,transplants,Saskatchewan,DCD,Combination transplants,0
+2022,transplants,Saskatchewan,LR,Combination transplants,
+2022,transplants,Saskatchewan,LUR,Combination transplants,
+2022,transplants,Saskatchewan,Total,Combination transplants,0
+2022,transplants,Manitoba,NDD,Combination transplants,0
+2022,transplants,Manitoba,DCD,Combination transplants,0
+2022,transplants,Manitoba,LR,Combination transplants,
+2022,transplants,Manitoba,LUR,Combination transplants,
+2022,transplants,Manitoba,Total,Combination transplants,0
+2022,transplants,Ontario,NDD,Combination transplants,36
+2022,transplants,Ontario,DCD,Combination transplants,3
+2022,transplants,Ontario,LR,Combination transplants,
+2022,transplants,Ontario,LUR,Combination transplants,
+2022,transplants,Ontario,Total,Combination transplants,39
+2022,transplants,Quebec,NDD,Combination transplants,9
+2022,transplants,Quebec,DCD,Combination transplants,0
+2022,transplants,Quebec,LR,Combination transplants,
+2022,transplants,Quebec,LUR,Combination transplants,
+2022,transplants,Quebec,Total,Combination transplants,9
+2022,transplants,Nova Scotia,NDD,Combination transplants,0
+2022,transplants,Nova Scotia,DCD,Combination transplants,0
+2022,transplants,Nova Scotia,LR,Combination transplants,
+2022,transplants,Nova Scotia,LUR,Combination transplants,
+2022,transplants,Nova Scotia,Total,Combination transplants,0
+2022,transplants,Canada,NDD,Combination transplants,61
+2022,transplants,Canada,DCD,Combination transplants,3
+2022,transplants,Canada,LR,Combination transplants,
+2022,transplants,Canada,LUR,Combination transplants,
+2022,transplants,Canada,Total,Combination transplants,64
+2022,transplants,British Columbia,NDD,Overall total,302
+2022,transplants,British Columbia,DCD,Overall total,89
+2022,transplants,British Columbia,LR,Overall total,28
+2022,transplants,British Columbia,LUR,Overall total,46
+2022,transplants,British Columbia,Total,Overall total,465
+2022,transplants,Alberta,NDD,Overall total,349
+2022,transplants,Alberta,DCD,Overall total,68
+2022,transplants,Alberta,LR,Overall total,34
+2022,transplants,Alberta,LUR,Overall total,40
+2022,transplants,Alberta,Total,Overall total,495
+2022,transplants,Saskatchewan,NDD,Overall total,17
+2022,transplants,Saskatchewan,DCD,Overall total,14
+2022,transplants,Saskatchewan,LR,Overall total,6
+2022,transplants,Saskatchewan,LUR,Overall total,0
+2022,transplants,Saskatchewan,Total,Overall total,37
+2022,transplants,Manitoba,NDD,Overall total,19
+2022,transplants,Manitoba,DCD,Overall total,19
+2022,transplants,Manitoba,LR,Overall total,13
+2022,transplants,Manitoba,LUR,Overall total,16
+2022,transplants,Manitoba,Total,Overall total,67
+2022,transplants,Ontario,NDD,Overall total,646
+2022,transplants,Ontario,DCD,Overall total,263
+2022,transplants,Ontario,LR,Overall total,184
+2022,transplants,Ontario,LUR,Overall total,124
+2022,transplants,Ontario,Total,Overall total,1217
+2022,transplants,Quebec,NDD,Overall total,366
+2022,transplants,Quebec,DCD,Overall total,117
+2022,transplants,Quebec,LR,Overall total,33
+2022,transplants,Quebec,LUR,Overall total,37
+2022,transplants,Quebec,Total,Overall total,553
+2022,transplants,Nova Scotia,NDD,Overall total,70
+2022,transplants,Nova Scotia,DCD,Overall total,17
+2022,transplants,Nova Scotia,LR,Overall total,2
+2022,transplants,Nova Scotia,LUR,Overall total,13
+2022,transplants,Nova Scotia,Total,Overall total,102
+2022,transplants,Canada,NDD,Overall total,1769
+2022,transplants,Canada,DCD,Overall total,587
+2022,transplants,Canada,LR,Overall total,300
+2022,transplants,Canada,LUR,Overall total,276
+2022,transplants,Canada,Total,Overall total,2936
+2022,waitlist,British Columbia,On hold,Kidney single pediatric,0
+2022,waitlist,British Columbia,Active,Kidney single pediatric,2
+2022,waitlist,British Columbia,Total,Kidney single pediatric,2
+2022,waitlist,Alberta,On hold,Kidney single pediatric,1
+2022,waitlist,Alberta,Active,Kidney single pediatric,2
+2022,waitlist,Alberta,Total,Kidney single pediatric,3
+2022,waitlist,Saskatchewan,On hold,Kidney single pediatric,0
+2022,waitlist,Saskatchewan,Active,Kidney single pediatric,0
+2022,waitlist,Saskatchewan,Total,Kidney single pediatric,0
+2022,waitlist,Manitoba,On hold,Kidney single pediatric,2
+2022,waitlist,Manitoba,Active,Kidney single pediatric,3
+2022,waitlist,Manitoba,Total,Kidney single pediatric,5
+2022,waitlist,Ontario,On hold,Kidney single pediatric,0
+2022,waitlist,Ontario,Active,Kidney single pediatric,4
+2022,waitlist,Ontario,Total,Kidney single pediatric,4
+2022,waitlist,Quebec,On hold,Kidney single pediatric,3
+2022,waitlist,Quebec,Active,Kidney single pediatric,3
+2022,waitlist,Quebec,Total,Kidney single pediatric,6
+2022,waitlist,Nova Scotia,On hold,Kidney single pediatric,0
+2022,waitlist,Nova Scotia,Active,Kidney single pediatric,2
+2022,waitlist,Nova Scotia,Total,Kidney single pediatric,2
+2022,waitlist,Canada,On hold,Kidney single pediatric,6
+2022,waitlist,Canada,Active,Kidney single pediatric,16
+2022,waitlist,Canada,Total,Kidney single pediatric,22
+2022,waitlist,British Columbia,On hold,Kidney single adult,284
+2022,waitlist,British Columbia,Active,Kidney single adult,129
+2022,waitlist,British Columbia,Total,Kidney single adult,413
+2022,waitlist,Alberta,On hold,Kidney single adult,112
+2022,waitlist,Alberta,Active,Kidney single adult,144
+2022,waitlist,Alberta,Total,Kidney single adult,256
+2022,waitlist,Saskatchewan,On hold,Kidney single adult,45
+2022,waitlist,Saskatchewan,Active,Kidney single adult,43
+2022,waitlist,Saskatchewan,Total,Kidney single adult,88
+2022,waitlist,Manitoba,On hold,Kidney single adult,113
+2022,waitlist,Manitoba,Active,Kidney single adult,117
+2022,waitlist,Manitoba,Total,Kidney single adult,230
+2022,waitlist,Ontario,On hold,Kidney single adult,414
+2022,waitlist,Ontario,Active,Kidney single adult,496
+2022,waitlist,Ontario,Total,Kidney single adult,910
+2022,waitlist,Quebec,On hold,Kidney single adult,194
+2022,waitlist,Quebec,Active,Kidney single adult,451
+2022,waitlist,Quebec,Total,Kidney single adult,645
+2022,waitlist,Nova Scotia,On hold,Kidney single adult,48
+2022,waitlist,Nova Scotia,Active,Kidney single adult,125
+2022,waitlist,Nova Scotia,Total,Kidney single adult,173
+2022,waitlist,Canada,On hold,Kidney single adult,1210
+2022,waitlist,Canada,Active,Kidney single adult,1505
+2022,waitlist,Canada,Total,Kidney single adult,2715
+2022,waitlist,British Columbia,On hold,En bloc kidney pediatric,0
+2022,waitlist,British Columbia,Active,En bloc kidney pediatric,0
+2022,waitlist,British Columbia,Total,En bloc kidney pediatric,0
+2022,waitlist,Alberta,On hold,En bloc kidney pediatric,0
+2022,waitlist,Alberta,Active,En bloc kidney pediatric,0
+2022,waitlist,Alberta,Total,En bloc kidney pediatric,0
+2022,waitlist,Saskatchewan,On hold,En bloc kidney pediatric,0
+2022,waitlist,Saskatchewan,Active,En bloc kidney pediatric,0
+2022,waitlist,Saskatchewan,Total,En bloc kidney pediatric,0
+2022,waitlist,Manitoba,On hold,En bloc kidney pediatric,0
+2022,waitlist,Manitoba,Active,En bloc kidney pediatric,0
+2022,waitlist,Manitoba,Total,En bloc kidney pediatric,0
+2022,waitlist,Ontario,On hold,En bloc kidney pediatric,0
+2022,waitlist,Ontario,Active,En bloc kidney pediatric,0
+2022,waitlist,Ontario,Total,En bloc kidney pediatric,0
+2022,waitlist,Quebec,On hold,En bloc kidney pediatric,0
+2022,waitlist,Quebec,Active,En bloc kidney pediatric,0
+2022,waitlist,Quebec,Total,En bloc kidney pediatric,0
+2022,waitlist,Nova Scotia,On hold,En bloc kidney pediatric,0
+2022,waitlist,Nova Scotia,Active,En bloc kidney pediatric,0
+2022,waitlist,Nova Scotia,Total,En bloc kidney pediatric,0
+2022,waitlist,Canada,On hold,En bloc kidney pediatric,0
+2022,waitlist,Canada,Active,En bloc kidney pediatric,0
+2022,waitlist,Canada,Total,En bloc kidney pediatric,0
+2022,waitlist,British Columbia,On hold,En bloc kidney adult,0
+2022,waitlist,British Columbia,Active,En bloc kidney adult,0
+2022,waitlist,British Columbia,Total,En bloc kidney adult,0
+2022,waitlist,Alberta,On hold,En bloc kidney adult,0
+2022,waitlist,Alberta,Active,En bloc kidney adult,0
+2022,waitlist,Alberta,Total,En bloc kidney adult,0
+2022,waitlist,Saskatchewan,On hold,En bloc kidney adult,0
+2022,waitlist,Saskatchewan,Active,En bloc kidney adult,0
+2022,waitlist,Saskatchewan,Total,En bloc kidney adult,0
+2022,waitlist,Manitoba,On hold,En bloc kidney adult,0
+2022,waitlist,Manitoba,Active,En bloc kidney adult,0
+2022,waitlist,Manitoba,Total,En bloc kidney adult,0
+2022,waitlist,Ontario,On hold,En bloc kidney adult,1
+2022,waitlist,Ontario,Active,En bloc kidney adult,4
+2022,waitlist,Ontario,Total,En bloc kidney adult,5
+2022,waitlist,Quebec,On hold,En bloc kidney adult,0
+2022,waitlist,Quebec,Active,En bloc kidney adult,0
+2022,waitlist,Quebec,Total,En bloc kidney adult,0
+2022,waitlist,Nova Scotia,On hold,En bloc kidney adult,0
+2022,waitlist,Nova Scotia,Active,En bloc kidney adult,0
+2022,waitlist,Nova Scotia,Total,En bloc kidney adult,0
+2022,waitlist,Canada,On hold,En bloc kidney adult,1
+2022,waitlist,Canada,Active,En bloc kidney adult,4
+2022,waitlist,Canada,Total,En bloc kidney adult,5
+2022,waitlist,British Columbia,On hold,Liver single pediatric,0
+2022,waitlist,British Columbia,Active,Liver single pediatric,0
+2022,waitlist,British Columbia,Total,Liver single pediatric,0
+2022,waitlist,Alberta,On hold,Liver single pediatric,0
+2022,waitlist,Alberta,Active,Liver single pediatric,2
+2022,waitlist,Alberta,Total,Liver single pediatric,2
+2022,waitlist,Saskatchewan,On hold,Liver single pediatric,0
+2022,waitlist,Saskatchewan,Active,Liver single pediatric,0
+2022,waitlist,Saskatchewan,Total,Liver single pediatric,0
+2022,waitlist,Manitoba,On hold,Liver single pediatric,0
+2022,waitlist,Manitoba,Active,Liver single pediatric,0
+2022,waitlist,Manitoba,Total,Liver single pediatric,0
+2022,waitlist,Ontario,On hold,Liver single pediatric,1
+2022,waitlist,Ontario,Active,Liver single pediatric,6
+2022,waitlist,Ontario,Total,Liver single pediatric,7
+2022,waitlist,Quebec,On hold,Liver single pediatric,2
+2022,waitlist,Quebec,Active,Liver single pediatric,2
+2022,waitlist,Quebec,Total,Liver single pediatric,4
+2022,waitlist,Nova Scotia,On hold,Liver single pediatric,0
+2022,waitlist,Nova Scotia,Active,Liver single pediatric,0
+2022,waitlist,Nova Scotia,Total,Liver single pediatric,0
+2022,waitlist,Canada,On hold,Liver single pediatric,3
+2022,waitlist,Canada,Active,Liver single pediatric,10
+2022,waitlist,Canada,Total,Liver single pediatric,13
+2022,waitlist,British Columbia,On hold,Liver single adult,4
+2022,waitlist,British Columbia,Active,Liver single adult,20
+2022,waitlist,British Columbia,Total,Liver single adult,24
+2022,waitlist,Alberta,On hold,Liver single adult,28
+2022,waitlist,Alberta,Active,Liver single adult,23
+2022,waitlist,Alberta,Total,Liver single adult,51
+2022,waitlist,Saskatchewan,On hold,Liver single adult,0
+2022,waitlist,Saskatchewan,Active,Liver single adult,0
+2022,waitlist,Saskatchewan,Total,Liver single adult,0
+2022,waitlist,Manitoba,On hold,Liver single adult,0
+2022,waitlist,Manitoba,Active,Liver single adult,0
+2022,waitlist,Manitoba,Total,Liver single adult,0
+2022,waitlist,Ontario,On hold,Liver single adult,74
+2022,waitlist,Ontario,Active,Liver single adult,146
+2022,waitlist,Ontario,Total,Liver single adult,220
+2022,waitlist,Quebec,On hold,Liver single adult,34
+2022,waitlist,Quebec,Active,Liver single adult,153
+2022,waitlist,Quebec,Total,Liver single adult,187
+2022,waitlist,Nova Scotia,On hold,Liver single adult,2
+2022,waitlist,Nova Scotia,Active,Liver single adult,2
+2022,waitlist,Nova Scotia,Total,Liver single adult,4
+2022,waitlist,Canada,On hold,Liver single adult,142
+2022,waitlist,Canada,Active,Liver single adult,344
+2022,waitlist,Canada,Total,Liver single adult,486
+2022,waitlist,British Columbia,On hold,Intestine pediatric,0
+2022,waitlist,British Columbia,Active,Intestine pediatric,0
+2022,waitlist,British Columbia,Total,Intestine pediatric,0
+2022,waitlist,Alberta,On hold,Intestine pediatric,0
+2022,waitlist,Alberta,Active,Intestine pediatric,0
+2022,waitlist,Alberta,Total,Intestine pediatric,0
+2022,waitlist,Saskatchewan,On hold,Intestine pediatric,0
+2022,waitlist,Saskatchewan,Active,Intestine pediatric,0
+2022,waitlist,Saskatchewan,Total,Intestine pediatric,0
+2022,waitlist,Manitoba,On hold,Intestine pediatric,0
+2022,waitlist,Manitoba,Active,Intestine pediatric,0
+2022,waitlist,Manitoba,Total,Intestine pediatric,0
+2022,waitlist,Ontario,On hold,Intestine pediatric,0
+2022,waitlist,Ontario,Active,Intestine pediatric,3
+2022,waitlist,Ontario,Total,Intestine pediatric,3
+2022,waitlist,Quebec,On hold,Intestine pediatric,0
+2022,waitlist,Quebec,Active,Intestine pediatric,0
+2022,waitlist,Quebec,Total,Intestine pediatric,0
+2022,waitlist,Nova Scotia,On hold,Intestine pediatric,0
+2022,waitlist,Nova Scotia,Active,Intestine pediatric,0
+2022,waitlist,Nova Scotia,Total,Intestine pediatric,0
+2022,waitlist,Canada,On hold,Intestine pediatric,0
+2022,waitlist,Canada,Active,Intestine pediatric,3
+2022,waitlist,Canada,Total,Intestine pediatric,3
+2022,waitlist,British Columbia,On hold,Intestine adult,0
+2022,waitlist,British Columbia,Active,Intestine adult,0
+2022,waitlist,British Columbia,Total,Intestine adult,0
+2022,waitlist,Alberta,On hold,Intestine adult,0
+2022,waitlist,Alberta,Active,Intestine adult,0
+2022,waitlist,Alberta,Total,Intestine adult,0
+2022,waitlist,Saskatchewan,On hold,Intestine adult,0
+2022,waitlist,Saskatchewan,Active,Intestine adult,0
+2022,waitlist,Saskatchewan,Total,Intestine adult,0
+2022,waitlist,Manitoba,On hold,Intestine adult,0
+2022,waitlist,Manitoba,Active,Intestine adult,0
+2022,waitlist,Manitoba,Total,Intestine adult,0
+2022,waitlist,Ontario,On hold,Intestine adult,1
+2022,waitlist,Ontario,Active,Intestine adult,0
+2022,waitlist,Ontario,Total,Intestine adult,1
+2022,waitlist,Quebec,On hold,Intestine adult,0
+2022,waitlist,Quebec,Active,Intestine adult,0
+2022,waitlist,Quebec,Total,Intestine adult,0
+2022,waitlist,Nova Scotia,On hold,Intestine adult,0
+2022,waitlist,Nova Scotia,Active,Intestine adult,0
+2022,waitlist,Nova Scotia,Total,Intestine adult,0
+2022,waitlist,Canada,On hold,Intestine adult,1
+2022,waitlist,Canada,Active,Intestine adult,0
+2022,waitlist,Canada,Total,Intestine adult,1
+2022,waitlist,British Columbia,On hold,Heart pediatric,0
+2022,waitlist,British Columbia,Active,Heart pediatric,0
+2022,waitlist,British Columbia,Total,Heart pediatric,0
+2022,waitlist,Alberta,On hold,Heart pediatric,0
+2022,waitlist,Alberta,Active,Heart pediatric,2
+2022,waitlist,Alberta,Total,Heart pediatric,2
+2022,waitlist,Saskatchewan,On hold,Heart pediatric,0
+2022,waitlist,Saskatchewan,Active,Heart pediatric,0
+2022,waitlist,Saskatchewan,Total,Heart pediatric,0
+2022,waitlist,Manitoba,On hold,Heart pediatric,0
+2022,waitlist,Manitoba,Active,Heart pediatric,0
+2022,waitlist,Manitoba,Total,Heart pediatric,0
+2022,waitlist,Ontario,On hold,Heart pediatric,0
+2022,waitlist,Ontario,Active,Heart pediatric,4
+2022,waitlist,Ontario,Total,Heart pediatric,4
+2022,waitlist,Quebec,On hold,Heart pediatric,3
+2022,waitlist,Quebec,Active,Heart pediatric,2
+2022,waitlist,Quebec,Total,Heart pediatric,5
+2022,waitlist,Nova Scotia,On hold,Heart pediatric,0
+2022,waitlist,Nova Scotia,Active,Heart pediatric,0
+2022,waitlist,Nova Scotia,Total,Heart pediatric,0
+2022,waitlist,Canada,On hold,Heart pediatric,3
+2022,waitlist,Canada,Active,Heart pediatric,8
+2022,waitlist,Canada,Total,Heart pediatric,11
+2022,waitlist,British Columbia,On hold,Heart adult,0
+2022,waitlist,British Columbia,Active,Heart adult,3
+2022,waitlist,British Columbia,Total,Heart adult,3
+2022,waitlist,Alberta,On hold,Heart adult,8
+2022,waitlist,Alberta,Active,Heart adult,26
+2022,waitlist,Alberta,Total,Heart adult,34
+2022,waitlist,Saskatchewan,On hold,Heart adult,0
+2022,waitlist,Saskatchewan,Active,Heart adult,0
+2022,waitlist,Saskatchewan,Total,Heart adult,0
+2022,waitlist,Manitoba,On hold,Heart adult,0
+2022,waitlist,Manitoba,Active,Heart adult,0
+2022,waitlist,Manitoba,Total,Heart adult,0
+2022,waitlist,Ontario,On hold,Heart adult,16
+2022,waitlist,Ontario,Active,Heart adult,18
+2022,waitlist,Ontario,Total,Heart adult,34
+2022,waitlist,Quebec,On hold,Heart adult,13
+2022,waitlist,Quebec,Active,Heart adult,28
+2022,waitlist,Quebec,Total,Heart adult,41
+2022,waitlist,Nova Scotia,On hold,Heart adult,4
+2022,waitlist,Nova Scotia,Active,Heart adult,3
+2022,waitlist,Nova Scotia,Total,Heart adult,7
+2022,waitlist,Canada,On hold,Heart adult,41
+2022,waitlist,Canada,Active,Heart adult,78
+2022,waitlist,Canada,Total,Heart adult,119
+2022,waitlist,British Columbia,On hold,Lung single pediatric,0
+2022,waitlist,British Columbia,Active,Lung single pediatric,0
+2022,waitlist,British Columbia,Total,Lung single pediatric,0
+2022,waitlist,Alberta,On hold,Lung single pediatric,0
+2022,waitlist,Alberta,Active,Lung single pediatric,0
+2022,waitlist,Alberta,Total,Lung single pediatric,0
+2022,waitlist,Saskatchewan,On hold,Lung single pediatric,0
+2022,waitlist,Saskatchewan,Active,Lung single pediatric,0
+2022,waitlist,Saskatchewan,Total,Lung single pediatric,0
+2022,waitlist,Manitoba,On hold,Lung single pediatric,0
+2022,waitlist,Manitoba,Active,Lung single pediatric,0
+2022,waitlist,Manitoba,Total,Lung single pediatric,0
+2022,waitlist,Ontario,On hold,Lung single pediatric,0
+2022,waitlist,Ontario,Active,Lung single pediatric,1
+2022,waitlist,Ontario,Total,Lung single pediatric,1
+2022,waitlist,Quebec,On hold,Lung single pediatric,0
+2022,waitlist,Quebec,Active,Lung single pediatric,0
+2022,waitlist,Quebec,Total,Lung single pediatric,0
+2022,waitlist,Nova Scotia,On hold,Lung single pediatric,0
+2022,waitlist,Nova Scotia,Active,Lung single pediatric,0
+2022,waitlist,Nova Scotia,Total,Lung single pediatric,0
+2022,waitlist,Canada,On hold,Lung single pediatric,0
+2022,waitlist,Canada,Active,Lung single pediatric,1
+2022,waitlist,Canada,Total,Lung single pediatric,1
+2022,waitlist,British Columbia,On hold,Lung single adult,0
+2022,waitlist,British Columbia,Active,Lung single adult,0
+2022,waitlist,British Columbia,Total,Lung single adult,0
+2022,waitlist,Alberta,On hold,Lung single adult,0
+2022,waitlist,Alberta,Active,Lung single adult,0
+2022,waitlist,Alberta,Total,Lung single adult,0
+2022,waitlist,Saskatchewan,On hold,Lung single adult,0
+2022,waitlist,Saskatchewan,Active,Lung single adult,0
+2022,waitlist,Saskatchewan,Total,Lung single adult,0
+2022,waitlist,Manitoba,On hold,Lung single adult,0
+2022,waitlist,Manitoba,Active,Lung single adult,0
+2022,waitlist,Manitoba,Total,Lung single adult,0
+2022,waitlist,Ontario,On hold,Lung single adult,4
+2022,waitlist,Ontario,Active,Lung single adult,29
+2022,waitlist,Ontario,Total,Lung single adult,33
+2022,waitlist,Quebec,On hold,Lung single adult,0
+2022,waitlist,Quebec,Active,Lung single adult,0
+2022,waitlist,Quebec,Total,Lung single adult,0
+2022,waitlist,Nova Scotia,On hold,Lung single adult,0
+2022,waitlist,Nova Scotia,Active,Lung single adult,0
+2022,waitlist,Nova Scotia,Total,Lung single adult,0
+2022,waitlist,Canada,On hold,Lung single adult,4
+2022,waitlist,Canada,Active,Lung single adult,29
+2022,waitlist,Canada,Total,Lung single adult,33
+2022,waitlist,British Columbia,On hold,Lung bilateral pediatric,0
+2022,waitlist,British Columbia,Active,Lung bilateral pediatric,0
+2022,waitlist,British Columbia,Total,Lung bilateral pediatric,0
+2022,waitlist,Alberta,On hold,Lung bilateral pediatric,0
+2022,waitlist,Alberta,Active,Lung bilateral pediatric,1
+2022,waitlist,Alberta,Total,Lung bilateral pediatric,1
+2022,waitlist,Saskatchewan,On hold,Lung bilateral pediatric,0
+2022,waitlist,Saskatchewan,Active,Lung bilateral pediatric,0
+2022,waitlist,Saskatchewan,Total,Lung bilateral pediatric,0
+2022,waitlist,Manitoba,On hold,Lung bilateral pediatric,0
+2022,waitlist,Manitoba,Active,Lung bilateral pediatric,0
+2022,waitlist,Manitoba,Total,Lung bilateral pediatric,0
+2022,waitlist,Ontario,On hold,Lung bilateral pediatric,0
+2022,waitlist,Ontario,Active,Lung bilateral pediatric,0
+2022,waitlist,Ontario,Total,Lung bilateral pediatric,0
+2022,waitlist,Quebec,On hold,Lung bilateral pediatric,0
+2022,waitlist,Quebec,Active,Lung bilateral pediatric,0
+2022,waitlist,Quebec,Total,Lung bilateral pediatric,0
+2022,waitlist,Nova Scotia,On hold,Lung bilateral pediatric,0
+2022,waitlist,Nova Scotia,Active,Lung bilateral pediatric,0
+2022,waitlist,Nova Scotia,Total,Lung bilateral pediatric,0
+2022,waitlist,Canada,On hold,Lung bilateral pediatric,0
+2022,waitlist,Canada,Active,Lung bilateral pediatric,1
+2022,waitlist,Canada,Total,Lung bilateral pediatric,1
+2022,waitlist,British Columbia,On hold,Lung bilateral adult,1
+2022,waitlist,British Columbia,Active,Lung bilateral adult,36
+2022,waitlist,British Columbia,Total,Lung bilateral adult,37
+2022,waitlist,Alberta,On hold,Lung bilateral adult,51
+2022,waitlist,Alberta,Active,Lung bilateral adult,37
+2022,waitlist,Alberta,Total,Lung bilateral adult,88
+2022,waitlist,Saskatchewan,On hold,Lung bilateral adult,0
+2022,waitlist,Saskatchewan,Active,Lung bilateral adult,0
+2022,waitlist,Saskatchewan,Total,Lung bilateral adult,0
+2022,waitlist,Manitoba,On hold,Lung bilateral adult,0
+2022,waitlist,Manitoba,Active,Lung bilateral adult,0
+2022,waitlist,Manitoba,Total,Lung bilateral adult,0
+2022,waitlist,Ontario,On hold,Lung bilateral adult,8
+2022,waitlist,Ontario,Active,Lung bilateral adult,32
+2022,waitlist,Ontario,Total,Lung bilateral adult,40
+2022,waitlist,Quebec,On hold,Lung bilateral adult,1
+2022,waitlist,Quebec,Active,Lung bilateral adult,7
+2022,waitlist,Quebec,Total,Lung bilateral adult,8
+2022,waitlist,Nova Scotia,On hold,Lung bilateral adult,0
+2022,waitlist,Nova Scotia,Active,Lung bilateral adult,0
+2022,waitlist,Nova Scotia,Total,Lung bilateral adult,0
+2022,waitlist,Canada,On hold,Lung bilateral adult,61
+2022,waitlist,Canada,Active,Lung bilateral adult,112
+2022,waitlist,Canada,Total,Lung bilateral adult,173
+2022,waitlist,British Columbia,On hold,Pancreas whole,6
+2022,waitlist,British Columbia,Active,Pancreas whole,3
+2022,waitlist,British Columbia,Total,Pancreas whole,9
+2022,waitlist,Alberta,On hold,Pancreas whole,5
+2022,waitlist,Alberta,Active,Pancreas whole,4
+2022,waitlist,Alberta,Total,Pancreas whole,9
+2022,waitlist,Saskatchewan,On hold,Pancreas whole,0
+2022,waitlist,Saskatchewan,Active,Pancreas whole,0
+2022,waitlist,Saskatchewan,Total,Pancreas whole,0
+2022,waitlist,Manitoba,On hold,Pancreas whole,0
+2022,waitlist,Manitoba,Active,Pancreas whole,0
+2022,waitlist,Manitoba,Total,Pancreas whole,0
+2022,waitlist,Ontario,On hold,Pancreas whole,7
+2022,waitlist,Ontario,Active,Pancreas whole,10
+2022,waitlist,Ontario,Total,Pancreas whole,17
+2022,waitlist,Quebec,On hold,Pancreas whole,1
+2022,waitlist,Quebec,Active,Pancreas whole,1
+2022,waitlist,Quebec,Total,Pancreas whole,2
+2022,waitlist,Nova Scotia,On hold,Pancreas whole,9
+2022,waitlist,Nova Scotia,Active,Pancreas whole,0
+2022,waitlist,Nova Scotia,Total,Pancreas whole,9
+2022,waitlist,Canada,On hold,Pancreas whole,28
+2022,waitlist,Canada,Active,Pancreas whole,18
+2022,waitlist,Canada,Total,Pancreas whole,46
+2022,waitlist,British Columbia,On hold,Pancreas islet,10
+2022,waitlist,British Columbia,Active,Pancreas islet,25
+2022,waitlist,British Columbia,Total,Pancreas islet,35
+2022,waitlist,Alberta,On hold,Pancreas islet,7
+2022,waitlist,Alberta,Active,Pancreas islet,12
+2022,waitlist,Alberta,Total,Pancreas islet,19
+2022,waitlist,Saskatchewan,On hold,Pancreas islet,0
+2022,waitlist,Saskatchewan,Active,Pancreas islet,0
+2022,waitlist,Saskatchewan,Total,Pancreas islet,0
+2022,waitlist,Manitoba,On hold,Pancreas islet,0
+2022,waitlist,Manitoba,Active,Pancreas islet,0
+2022,waitlist,Manitoba,Total,Pancreas islet,0
+2022,waitlist,Ontario,On hold,Pancreas islet,1
+2022,waitlist,Ontario,Active,Pancreas islet,6
+2022,waitlist,Ontario,Total,Pancreas islet,7
+2022,waitlist,Quebec,On hold,Pancreas islet,1
+2022,waitlist,Quebec,Active,Pancreas islet,7
+2022,waitlist,Quebec,Total,Pancreas islet,8
+2022,waitlist,Nova Scotia,On hold,Pancreas islet,0
+2022,waitlist,Nova Scotia,Active,Pancreas islet,0
+2022,waitlist,Nova Scotia,Total,Pancreas islet,0
+2022,waitlist,Canada,On hold,Pancreas islet,19
+2022,waitlist,Canada,Active,Pancreas islet,50
+2022,waitlist,Canada,Total,Pancreas islet,69
+2022,waitlist,British Columbia,On hold,Pancreas segment,0
+2022,waitlist,British Columbia,Active,Pancreas segment,0
+2022,waitlist,British Columbia,Total,Pancreas segment,0
+2022,waitlist,Alberta,On hold,Pancreas segment,0
+2022,waitlist,Alberta,Active,Pancreas segment,0
+2022,waitlist,Alberta,Total,Pancreas segment,0
+2022,waitlist,Saskatchewan,On hold,Pancreas segment,0
+2022,waitlist,Saskatchewan,Active,Pancreas segment,0
+2022,waitlist,Saskatchewan,Total,Pancreas segment,0
+2022,waitlist,Manitoba,On hold,Pancreas segment,0
+2022,waitlist,Manitoba,Active,Pancreas segment,0
+2022,waitlist,Manitoba,Total,Pancreas segment,0
+2022,waitlist,Ontario,On hold,Pancreas segment,0
+2022,waitlist,Ontario,Active,Pancreas segment,0
+2022,waitlist,Ontario,Total,Pancreas segment,0
+2022,waitlist,Quebec,On hold,Pancreas segment,0
+2022,waitlist,Quebec,Active,Pancreas segment,0
+2022,waitlist,Quebec,Total,Pancreas segment,0
+2022,waitlist,Nova Scotia,On hold,Pancreas segment,0
+2022,waitlist,Nova Scotia,Active,Pancreas segment,0
+2022,waitlist,Nova Scotia,Total,Pancreas segment,0
+2022,waitlist,Canada,On hold,Pancreas segment,0
+2022,waitlist,Canada,Active,Pancreas segment,0
+2022,waitlist,Canada,Total,Pancreas segment,0
+2022,waitlist,British Columbia,On hold,Combination transplants,2
+2022,waitlist,British Columbia,Active,Combination transplants,2
+2022,waitlist,British Columbia,Total,Combination transplants,4
+2022,waitlist,Alberta,On hold,Combination transplants,11
+2022,waitlist,Alberta,Active,Combination transplants,10
+2022,waitlist,Alberta,Total,Combination transplants,21
+2022,waitlist,Saskatchewan,On hold,Combination transplants,0
+2022,waitlist,Saskatchewan,Active,Combination transplants,0
+2022,waitlist,Saskatchewan,Total,Combination transplants,0
+2022,waitlist,Manitoba,On hold,Combination transplants,0
+2022,waitlist,Manitoba,Active,Combination transplants,0
+2022,waitlist,Manitoba,Total,Combination transplants,0
+2022,waitlist,Ontario,On hold,Combination transplants,15
+2022,waitlist,Ontario,Active,Combination transplants,30
+2022,waitlist,Ontario,Total,Combination transplants,45
+2022,waitlist,Quebec,On hold,Combination transplants,3
+2022,waitlist,Quebec,Active,Combination transplants,4
+2022,waitlist,Quebec,Total,Combination transplants,7
+2022,waitlist,Nova Scotia,On hold,Combination transplants,1
+2022,waitlist,Nova Scotia,Active,Combination transplants,1
+2022,waitlist,Nova Scotia,Total,Combination transplants,2
+2022,waitlist,Canada,On hold,Combination transplants,32
+2022,waitlist,Canada,Active,Combination transplants,47
+2022,waitlist,Canada,Total,Combination transplants,79
+2022,waitlist,British Columbia,On hold,Overall total,307
+2022,waitlist,British Columbia,Active,Overall total,220
+2022,waitlist,British Columbia,Total,Overall total,527
+2022,waitlist,Alberta,On hold,Overall total,223
+2022,waitlist,Alberta,Active,Overall total,263
+2022,waitlist,Alberta,Total,Overall total,486
+2022,waitlist,Saskatchewan,On hold,Overall total,45
+2022,waitlist,Saskatchewan,Active,Overall total,43
+2022,waitlist,Saskatchewan,Total,Overall total,88
+2022,waitlist,Manitoba,On hold,Overall total,115
+2022,waitlist,Manitoba,Active,Overall total,120
+2022,waitlist,Manitoba,Total,Overall total,235
+2022,waitlist,Ontario,On hold,Overall total,542
+2022,waitlist,Ontario,Active,Overall total,789
+2022,waitlist,Ontario,Total,Overall total,1331
+2022,waitlist,Quebec,On hold,Overall total,255
+2022,waitlist,Quebec,Active,Overall total,658
+2022,waitlist,Quebec,Total,Overall total,913
+2022,waitlist,Nova Scotia,On hold,Overall total,64
+2022,waitlist,Nova Scotia,Active,Overall total,133
+2022,waitlist,Nova Scotia,Total,Overall total,197
+2022,waitlist,Canada,On hold,Overall total,1551
+2022,waitlist,Canada,Active,Overall total,2226
+2022,waitlist,Canada,Total,Overall total,3777
+2022,waitlist_exits,British Columbia,Withdrawals,Kidney single pediatric,0
+2022,waitlist_exits,British Columbia,Deaths,Kidney single pediatric,0
+2022,waitlist_exits,British Columbia,Total,Kidney single pediatric,0
+2022,waitlist_exits,Alberta,Withdrawals,Kidney single pediatric,0
+2022,waitlist_exits,Alberta,Deaths,Kidney single pediatric,0
+2022,waitlist_exits,Alberta,Total,Kidney single pediatric,0
+2022,waitlist_exits,Saskatchewan,Withdrawals,Kidney single pediatric,0
+2022,waitlist_exits,Saskatchewan,Deaths,Kidney single pediatric,0
+2022,waitlist_exits,Saskatchewan,Total,Kidney single pediatric,0
+2022,waitlist_exits,Manitoba,Withdrawals,Kidney single pediatric,1
+2022,waitlist_exits,Manitoba,Deaths,Kidney single pediatric,0
+2022,waitlist_exits,Manitoba,Total,Kidney single pediatric,1
+2022,waitlist_exits,Ontario,Withdrawals,Kidney single pediatric,1
+2022,waitlist_exits,Ontario,Deaths,Kidney single pediatric,0
+2022,waitlist_exits,Ontario,Total,Kidney single pediatric,1
+2022,waitlist_exits,Quebec,Withdrawals,Kidney single pediatric,1
+2022,waitlist_exits,Quebec,Deaths,Kidney single pediatric,0
+2022,waitlist_exits,Quebec,Total,Kidney single pediatric,1
+2022,waitlist_exits,Nova Scotia,Withdrawals,Kidney single pediatric,0
+2022,waitlist_exits,Nova Scotia,Deaths,Kidney single pediatric,0
+2022,waitlist_exits,Nova Scotia,Total,Kidney single pediatric,0
+2022,waitlist_exits,Canada,Withdrawals,Kidney single pediatric,3
+2022,waitlist_exits,Canada,Deaths,Kidney single pediatric,0
+2022,waitlist_exits,Canada,Total,Kidney single pediatric,3
+2022,waitlist_exits,British Columbia,Withdrawals,Kidney single adult,93
+2022,waitlist_exits,British Columbia,Deaths,Kidney single adult,4
+2022,waitlist_exits,British Columbia,Total,Kidney single adult,97
+2022,waitlist_exits,Alberta,Withdrawals,Kidney single adult,11
+2022,waitlist_exits,Alberta,Deaths,Kidney single adult,15
+2022,waitlist_exits,Alberta,Total,Kidney single adult,26
+2022,waitlist_exits,Saskatchewan,Withdrawals,Kidney single adult,0
+2022,waitlist_exits,Saskatchewan,Deaths,Kidney single adult,0
+2022,waitlist_exits,Saskatchewan,Total,Kidney single adult,0
+2022,waitlist_exits,Manitoba,Withdrawals,Kidney single adult,18
+2022,waitlist_exits,Manitoba,Deaths,Kidney single adult,20
+2022,waitlist_exits,Manitoba,Total,Kidney single adult,38
+2022,waitlist_exits,Ontario,Withdrawals,Kidney single adult,44
+2022,waitlist_exits,Ontario,Deaths,Kidney single adult,56
+2022,waitlist_exits,Ontario,Total,Kidney single adult,100
+2022,waitlist_exits,Quebec,Withdrawals,Kidney single adult,36
+2022,waitlist_exits,Quebec,Deaths,Kidney single adult,18
+2022,waitlist_exits,Quebec,Total,Kidney single adult,54
+2022,waitlist_exits,Nova Scotia,Withdrawals,Kidney single adult,12
+2022,waitlist_exits,Nova Scotia,Deaths,Kidney single adult,0
+2022,waitlist_exits,Nova Scotia,Total,Kidney single adult,12
+2022,waitlist_exits,Canada,Withdrawals,Kidney single adult,214
+2022,waitlist_exits,Canada,Deaths,Kidney single adult,113
+2022,waitlist_exits,Canada,Total,Kidney single adult,327
+2022,waitlist_exits,British Columbia,Withdrawals,En bloc kidney pediatric,0
+2022,waitlist_exits,British Columbia,Deaths,En bloc kidney pediatric,0
+2022,waitlist_exits,British Columbia,Total,En bloc kidney pediatric,0
+2022,waitlist_exits,Alberta,Withdrawals,En bloc kidney pediatric,0
+2022,waitlist_exits,Alberta,Deaths,En bloc kidney pediatric,0
+2022,waitlist_exits,Alberta,Total,En bloc kidney pediatric,0
+2022,waitlist_exits,Saskatchewan,Withdrawals,En bloc kidney pediatric,0
+2022,waitlist_exits,Saskatchewan,Deaths,En bloc kidney pediatric,0
+2022,waitlist_exits,Saskatchewan,Total,En bloc kidney pediatric,0
+2022,waitlist_exits,Manitoba,Withdrawals,En bloc kidney pediatric,0
+2022,waitlist_exits,Manitoba,Deaths,En bloc kidney pediatric,0
+2022,waitlist_exits,Manitoba,Total,En bloc kidney pediatric,0
+2022,waitlist_exits,Ontario,Withdrawals,En bloc kidney pediatric,0
+2022,waitlist_exits,Ontario,Deaths,En bloc kidney pediatric,0
+2022,waitlist_exits,Ontario,Total,En bloc kidney pediatric,0
+2022,waitlist_exits,Quebec,Withdrawals,En bloc kidney pediatric,0
+2022,waitlist_exits,Quebec,Deaths,En bloc kidney pediatric,0
+2022,waitlist_exits,Quebec,Total,En bloc kidney pediatric,0
+2022,waitlist_exits,Nova Scotia,Withdrawals,En bloc kidney pediatric,0
+2022,waitlist_exits,Nova Scotia,Deaths,En bloc kidney pediatric,0
+2022,waitlist_exits,Nova Scotia,Total,En bloc kidney pediatric,0
+2022,waitlist_exits,Canada,Withdrawals,En bloc kidney pediatric,0
+2022,waitlist_exits,Canada,Deaths,En bloc kidney pediatric,0
+2022,waitlist_exits,Canada,Total,En bloc kidney pediatric,0
+2022,waitlist_exits,British Columbia,Withdrawals,En bloc kidney adult,0
+2022,waitlist_exits,British Columbia,Deaths,En bloc kidney adult,0
+2022,waitlist_exits,British Columbia,Total,En bloc kidney adult,0
+2022,waitlist_exits,Alberta,Withdrawals,En bloc kidney adult,0
+2022,waitlist_exits,Alberta,Deaths,En bloc kidney adult,0
+2022,waitlist_exits,Alberta,Total,En bloc kidney adult,0
+2022,waitlist_exits,Saskatchewan,Withdrawals,En bloc kidney adult,0
+2022,waitlist_exits,Saskatchewan,Deaths,En bloc kidney adult,0
+2022,waitlist_exits,Saskatchewan,Total,En bloc kidney adult,0
+2022,waitlist_exits,Manitoba,Withdrawals,En bloc kidney adult,0
+2022,waitlist_exits,Manitoba,Deaths,En bloc kidney adult,0
+2022,waitlist_exits,Manitoba,Total,En bloc kidney adult,0
+2022,waitlist_exits,Ontario,Withdrawals,En bloc kidney adult,1
+2022,waitlist_exits,Ontario,Deaths,En bloc kidney adult,0
+2022,waitlist_exits,Ontario,Total,En bloc kidney adult,1
+2022,waitlist_exits,Quebec,Withdrawals,En bloc kidney adult,0
+2022,waitlist_exits,Quebec,Deaths,En bloc kidney adult,0
+2022,waitlist_exits,Quebec,Total,En bloc kidney adult,0
+2022,waitlist_exits,Nova Scotia,Withdrawals,En bloc kidney adult,0
+2022,waitlist_exits,Nova Scotia,Deaths,En bloc kidney adult,0
+2022,waitlist_exits,Nova Scotia,Total,En bloc kidney adult,0
+2022,waitlist_exits,Canada,Withdrawals,En bloc kidney adult,1
+2022,waitlist_exits,Canada,Deaths,En bloc kidney adult,0
+2022,waitlist_exits,Canada,Total,En bloc kidney adult,1
+2022,waitlist_exits,British Columbia,Withdrawals,Liver single pediatric,0
+2022,waitlist_exits,British Columbia,Deaths,Liver single pediatric,0
+2022,waitlist_exits,British Columbia,Total,Liver single pediatric,0
+2022,waitlist_exits,Alberta,Withdrawals,Liver single pediatric,0
+2022,waitlist_exits,Alberta,Deaths,Liver single pediatric,0
+2022,waitlist_exits,Alberta,Total,Liver single pediatric,0
+2022,waitlist_exits,Saskatchewan,Withdrawals,Liver single pediatric,0
+2022,waitlist_exits,Saskatchewan,Deaths,Liver single pediatric,0
+2022,waitlist_exits,Saskatchewan,Total,Liver single pediatric,0
+2022,waitlist_exits,Manitoba,Withdrawals,Liver single pediatric,0
+2022,waitlist_exits,Manitoba,Deaths,Liver single pediatric,0
+2022,waitlist_exits,Manitoba,Total,Liver single pediatric,0
+2022,waitlist_exits,Ontario,Withdrawals,Liver single pediatric,2
+2022,waitlist_exits,Ontario,Deaths,Liver single pediatric,0
+2022,waitlist_exits,Ontario,Total,Liver single pediatric,2
+2022,waitlist_exits,Quebec,Withdrawals,Liver single pediatric,1
+2022,waitlist_exits,Quebec,Deaths,Liver single pediatric,0
+2022,waitlist_exits,Quebec,Total,Liver single pediatric,1
+2022,waitlist_exits,Nova Scotia,Withdrawals,Liver single pediatric,0
+2022,waitlist_exits,Nova Scotia,Deaths,Liver single pediatric,0
+2022,waitlist_exits,Nova Scotia,Total,Liver single pediatric,0
+2022,waitlist_exits,Canada,Withdrawals,Liver single pediatric,3
+2022,waitlist_exits,Canada,Deaths,Liver single pediatric,0
+2022,waitlist_exits,Canada,Total,Liver single pediatric,3
+2022,waitlist_exits,British Columbia,Withdrawals,Liver single adult,13
+2022,waitlist_exits,British Columbia,Deaths,Liver single adult,1
+2022,waitlist_exits,British Columbia,Total,Liver single adult,14
+2022,waitlist_exits,Alberta,Withdrawals,Liver single adult,3
+2022,waitlist_exits,Alberta,Deaths,Liver single adult,12
+2022,waitlist_exits,Alberta,Total,Liver single adult,15
+2022,waitlist_exits,Saskatchewan,Withdrawals,Liver single adult,0
+2022,waitlist_exits,Saskatchewan,Deaths,Liver single adult,0
+2022,waitlist_exits,Saskatchewan,Total,Liver single adult,0
+2022,waitlist_exits,Manitoba,Withdrawals,Liver single adult,0
+2022,waitlist_exits,Manitoba,Deaths,Liver single adult,0
+2022,waitlist_exits,Manitoba,Total,Liver single adult,0
+2022,waitlist_exits,Ontario,Withdrawals,Liver single adult,98
+2022,waitlist_exits,Ontario,Deaths,Liver single adult,66
+2022,waitlist_exits,Ontario,Total,Liver single adult,164
+2022,waitlist_exits,Quebec,Withdrawals,Liver single adult,23
+2022,waitlist_exits,Quebec,Deaths,Liver single adult,22
+2022,waitlist_exits,Quebec,Total,Liver single adult,45
+2022,waitlist_exits,Nova Scotia,Withdrawals,Liver single adult,5
+2022,waitlist_exits,Nova Scotia,Deaths,Liver single adult,3
+2022,waitlist_exits,Nova Scotia,Total,Liver single adult,8
+2022,waitlist_exits,Canada,Withdrawals,Liver single adult,142
+2022,waitlist_exits,Canada,Deaths,Liver single adult,104
+2022,waitlist_exits,Canada,Total,Liver single adult,246
+2022,waitlist_exits,British Columbia,Withdrawals,Intestine pediatric,0
+2022,waitlist_exits,British Columbia,Deaths,Intestine pediatric,0
+2022,waitlist_exits,British Columbia,Total,Intestine pediatric,0
+2022,waitlist_exits,Alberta,Withdrawals,Intestine pediatric,0
+2022,waitlist_exits,Alberta,Deaths,Intestine pediatric,0
+2022,waitlist_exits,Alberta,Total,Intestine pediatric,0
+2022,waitlist_exits,Saskatchewan,Withdrawals,Intestine pediatric,0
+2022,waitlist_exits,Saskatchewan,Deaths,Intestine pediatric,0
+2022,waitlist_exits,Saskatchewan,Total,Intestine pediatric,0
+2022,waitlist_exits,Manitoba,Withdrawals,Intestine pediatric,0
+2022,waitlist_exits,Manitoba,Deaths,Intestine pediatric,0
+2022,waitlist_exits,Manitoba,Total,Intestine pediatric,0
+2022,waitlist_exits,Ontario,Withdrawals,Intestine pediatric,0
+2022,waitlist_exits,Ontario,Deaths,Intestine pediatric,0
+2022,waitlist_exits,Ontario,Total,Intestine pediatric,0
+2022,waitlist_exits,Quebec,Withdrawals,Intestine pediatric,0
+2022,waitlist_exits,Quebec,Deaths,Intestine pediatric,0
+2022,waitlist_exits,Quebec,Total,Intestine pediatric,0
+2022,waitlist_exits,Nova Scotia,Withdrawals,Intestine pediatric,0
+2022,waitlist_exits,Nova Scotia,Deaths,Intestine pediatric,0
+2022,waitlist_exits,Nova Scotia,Total,Intestine pediatric,0
+2022,waitlist_exits,Canada,Withdrawals,Intestine pediatric,0
+2022,waitlist_exits,Canada,Deaths,Intestine pediatric,0
+2022,waitlist_exits,Canada,Total,Intestine pediatric,0
+2022,waitlist_exits,British Columbia,Withdrawals,Intestine adult,0
+2022,waitlist_exits,British Columbia,Deaths,Intestine adult,0
+2022,waitlist_exits,British Columbia,Total,Intestine adult,0
+2022,waitlist_exits,Alberta,Withdrawals,Intestine adult,0
+2022,waitlist_exits,Alberta,Deaths,Intestine adult,0
+2022,waitlist_exits,Alberta,Total,Intestine adult,0
+2022,waitlist_exits,Saskatchewan,Withdrawals,Intestine adult,0
+2022,waitlist_exits,Saskatchewan,Deaths,Intestine adult,0
+2022,waitlist_exits,Saskatchewan,Total,Intestine adult,0
+2022,waitlist_exits,Manitoba,Withdrawals,Intestine adult,0
+2022,waitlist_exits,Manitoba,Deaths,Intestine adult,0
+2022,waitlist_exits,Manitoba,Total,Intestine adult,0
+2022,waitlist_exits,Ontario,Withdrawals,Intestine adult,0
+2022,waitlist_exits,Ontario,Deaths,Intestine adult,0
+2022,waitlist_exits,Ontario,Total,Intestine adult,0
+2022,waitlist_exits,Quebec,Withdrawals,Intestine adult,0
+2022,waitlist_exits,Quebec,Deaths,Intestine adult,0
+2022,waitlist_exits,Quebec,Total,Intestine adult,0
+2022,waitlist_exits,Nova Scotia,Withdrawals,Intestine adult,0
+2022,waitlist_exits,Nova Scotia,Deaths,Intestine adult,0
+2022,waitlist_exits,Nova Scotia,Total,Intestine adult,0
+2022,waitlist_exits,Canada,Withdrawals,Intestine adult,0
+2022,waitlist_exits,Canada,Deaths,Intestine adult,0
+2022,waitlist_exits,Canada,Total,Intestine adult,0
+2022,waitlist_exits,British Columbia,Withdrawals,Heart pediatric,1
+2022,waitlist_exits,British Columbia,Deaths,Heart pediatric,0
+2022,waitlist_exits,British Columbia,Total,Heart pediatric,1
+2022,waitlist_exits,Alberta,Withdrawals,Heart pediatric,0
+2022,waitlist_exits,Alberta,Deaths,Heart pediatric,0
+2022,waitlist_exits,Alberta,Total,Heart pediatric,0
+2022,waitlist_exits,Saskatchewan,Withdrawals,Heart pediatric,0
+2022,waitlist_exits,Saskatchewan,Deaths,Heart pediatric,0
+2022,waitlist_exits,Saskatchewan,Total,Heart pediatric,0
+2022,waitlist_exits,Manitoba,Withdrawals,Heart pediatric,0
+2022,waitlist_exits,Manitoba,Deaths,Heart pediatric,0
+2022,waitlist_exits,Manitoba,Total,Heart pediatric,0
+2022,waitlist_exits,Ontario,Withdrawals,Heart pediatric,2
+2022,waitlist_exits,Ontario,Deaths,Heart pediatric,0
+2022,waitlist_exits,Ontario,Total,Heart pediatric,2
+2022,waitlist_exits,Quebec,Withdrawals,Heart pediatric,0
+2022,waitlist_exits,Quebec,Deaths,Heart pediatric,1
+2022,waitlist_exits,Quebec,Total,Heart pediatric,1
+2022,waitlist_exits,Nova Scotia,Withdrawals,Heart pediatric,0
+2022,waitlist_exits,Nova Scotia,Deaths,Heart pediatric,0
+2022,waitlist_exits,Nova Scotia,Total,Heart pediatric,0
+2022,waitlist_exits,Canada,Withdrawals,Heart pediatric,3
+2022,waitlist_exits,Canada,Deaths,Heart pediatric,1
+2022,waitlist_exits,Canada,Total,Heart pediatric,4
+2022,waitlist_exits,British Columbia,Withdrawals,Heart adult,3
+2022,waitlist_exits,British Columbia,Deaths,Heart adult,0
+2022,waitlist_exits,British Columbia,Total,Heart adult,3
+2022,waitlist_exits,Alberta,Withdrawals,Heart adult,1
+2022,waitlist_exits,Alberta,Deaths,Heart adult,2
+2022,waitlist_exits,Alberta,Total,Heart adult,3
+2022,waitlist_exits,Saskatchewan,Withdrawals,Heart adult,0
+2022,waitlist_exits,Saskatchewan,Deaths,Heart adult,0
+2022,waitlist_exits,Saskatchewan,Total,Heart adult,0
+2022,waitlist_exits,Manitoba,Withdrawals,Heart adult,0
+2022,waitlist_exits,Manitoba,Deaths,Heart adult,0
+2022,waitlist_exits,Manitoba,Total,Heart adult,0
+2022,waitlist_exits,Ontario,Withdrawals,Heart adult,5
+2022,waitlist_exits,Ontario,Deaths,Heart adult,3
+2022,waitlist_exits,Ontario,Total,Heart adult,8
+2022,waitlist_exits,Quebec,Withdrawals,Heart adult,5
+2022,waitlist_exits,Quebec,Deaths,Heart adult,2
+2022,waitlist_exits,Quebec,Total,Heart adult,7
+2022,waitlist_exits,Nova Scotia,Withdrawals,Heart adult,1
+2022,waitlist_exits,Nova Scotia,Deaths,Heart adult,0
+2022,waitlist_exits,Nova Scotia,Total,Heart adult,1
+2022,waitlist_exits,Canada,Withdrawals,Heart adult,15
+2022,waitlist_exits,Canada,Deaths,Heart adult,7
+2022,waitlist_exits,Canada,Total,Heart adult,22
+2022,waitlist_exits,British Columbia,Withdrawals,Lung single pediatric,0
+2022,waitlist_exits,British Columbia,Deaths,Lung single pediatric,0
+2022,waitlist_exits,British Columbia,Total,Lung single pediatric,0
+2022,waitlist_exits,Alberta,Withdrawals,Lung single pediatric,0
+2022,waitlist_exits,Alberta,Deaths,Lung single pediatric,0
+2022,waitlist_exits,Alberta,Total,Lung single pediatric,0
+2022,waitlist_exits,Saskatchewan,Withdrawals,Lung single pediatric,0
+2022,waitlist_exits,Saskatchewan,Deaths,Lung single pediatric,0
+2022,waitlist_exits,Saskatchewan,Total,Lung single pediatric,0
+2022,waitlist_exits,Manitoba,Withdrawals,Lung single pediatric,0
+2022,waitlist_exits,Manitoba,Deaths,Lung single pediatric,0
+2022,waitlist_exits,Manitoba,Total,Lung single pediatric,0
+2022,waitlist_exits,Ontario,Withdrawals,Lung single pediatric,0
+2022,waitlist_exits,Ontario,Deaths,Lung single pediatric,0
+2022,waitlist_exits,Ontario,Total,Lung single pediatric,0
+2022,waitlist_exits,Quebec,Withdrawals,Lung single pediatric,0
+2022,waitlist_exits,Quebec,Deaths,Lung single pediatric,0
+2022,waitlist_exits,Quebec,Total,Lung single pediatric,0
+2022,waitlist_exits,Nova Scotia,Withdrawals,Lung single pediatric,0
+2022,waitlist_exits,Nova Scotia,Deaths,Lung single pediatric,0
+2022,waitlist_exits,Nova Scotia,Total,Lung single pediatric,0
+2022,waitlist_exits,Canada,Withdrawals,Lung single pediatric,0
+2022,waitlist_exits,Canada,Deaths,Lung single pediatric,0
+2022,waitlist_exits,Canada,Total,Lung single pediatric,0
+2022,waitlist_exits,British Columbia,Withdrawals,Lung single adult,1
+2022,waitlist_exits,British Columbia,Deaths,Lung single adult,0
+2022,waitlist_exits,British Columbia,Total,Lung single adult,1
+2022,waitlist_exits,Alberta,Withdrawals,Lung single adult,0
+2022,waitlist_exits,Alberta,Deaths,Lung single adult,0
+2022,waitlist_exits,Alberta,Total,Lung single adult,0
+2022,waitlist_exits,Saskatchewan,Withdrawals,Lung single adult,0
+2022,waitlist_exits,Saskatchewan,Deaths,Lung single adult,0
+2022,waitlist_exits,Saskatchewan,Total,Lung single adult,0
+2022,waitlist_exits,Manitoba,Withdrawals,Lung single adult,0
+2022,waitlist_exits,Manitoba,Deaths,Lung single adult,0
+2022,waitlist_exits,Manitoba,Total,Lung single adult,0
+2022,waitlist_exits,Ontario,Withdrawals,Lung single adult,1
+2022,waitlist_exits,Ontario,Deaths,Lung single adult,6
+2022,waitlist_exits,Ontario,Total,Lung single adult,7
+2022,waitlist_exits,Quebec,Withdrawals,Lung single adult,0
+2022,waitlist_exits,Quebec,Deaths,Lung single adult,0
+2022,waitlist_exits,Quebec,Total,Lung single adult,0
+2022,waitlist_exits,Nova Scotia,Withdrawals,Lung single adult,0
+2022,waitlist_exits,Nova Scotia,Deaths,Lung single adult,0
+2022,waitlist_exits,Nova Scotia,Total,Lung single adult,0
+2022,waitlist_exits,Canada,Withdrawals,Lung single adult,2
+2022,waitlist_exits,Canada,Deaths,Lung single adult,6
+2022,waitlist_exits,Canada,Total,Lung single adult,8
+2022,waitlist_exits,British Columbia,Withdrawals,Lung bilateral pediatric,0
+2022,waitlist_exits,British Columbia,Deaths,Lung bilateral pediatric,0
+2022,waitlist_exits,British Columbia,Total,Lung bilateral pediatric,0
+2022,waitlist_exits,Alberta,Withdrawals,Lung bilateral pediatric,0
+2022,waitlist_exits,Alberta,Deaths,Lung bilateral pediatric,0
+2022,waitlist_exits,Alberta,Total,Lung bilateral pediatric,0
+2022,waitlist_exits,Saskatchewan,Withdrawals,Lung bilateral pediatric,0
+2022,waitlist_exits,Saskatchewan,Deaths,Lung bilateral pediatric,0
+2022,waitlist_exits,Saskatchewan,Total,Lung bilateral pediatric,0
+2022,waitlist_exits,Manitoba,Withdrawals,Lung bilateral pediatric,0
+2022,waitlist_exits,Manitoba,Deaths,Lung bilateral pediatric,0
+2022,waitlist_exits,Manitoba,Total,Lung bilateral pediatric,0
+2022,waitlist_exits,Ontario,Withdrawals,Lung bilateral pediatric,0
+2022,waitlist_exits,Ontario,Deaths,Lung bilateral pediatric,0
+2022,waitlist_exits,Ontario,Total,Lung bilateral pediatric,0
+2022,waitlist_exits,Quebec,Withdrawals,Lung bilateral pediatric,0
+2022,waitlist_exits,Quebec,Deaths,Lung bilateral pediatric,0
+2022,waitlist_exits,Quebec,Total,Lung bilateral pediatric,0
+2022,waitlist_exits,Nova Scotia,Withdrawals,Lung bilateral pediatric,0
+2022,waitlist_exits,Nova Scotia,Deaths,Lung bilateral pediatric,0
+2022,waitlist_exits,Nova Scotia,Total,Lung bilateral pediatric,0
+2022,waitlist_exits,Canada,Withdrawals,Lung bilateral pediatric,0
+2022,waitlist_exits,Canada,Deaths,Lung bilateral pediatric,0
+2022,waitlist_exits,Canada,Total,Lung bilateral pediatric,0
+2022,waitlist_exits,British Columbia,Withdrawals,Lung bilateral adult,12
+2022,waitlist_exits,British Columbia,Deaths,Lung bilateral adult,4
+2022,waitlist_exits,British Columbia,Total,Lung bilateral adult,16
+2022,waitlist_exits,Alberta,Withdrawals,Lung bilateral adult,2
+2022,waitlist_exits,Alberta,Deaths,Lung bilateral adult,15
+2022,waitlist_exits,Alberta,Total,Lung bilateral adult,17
+2022,waitlist_exits,Saskatchewan,Withdrawals,Lung bilateral adult,0
+2022,waitlist_exits,Saskatchewan,Deaths,Lung bilateral adult,0
+2022,waitlist_exits,Saskatchewan,Total,Lung bilateral adult,0
+2022,waitlist_exits,Manitoba,Withdrawals,Lung bilateral adult,0
+2022,waitlist_exits,Manitoba,Deaths,Lung bilateral adult,0
+2022,waitlist_exits,Manitoba,Total,Lung bilateral adult,0
+2022,waitlist_exits,Ontario,Withdrawals,Lung bilateral adult,8
+2022,waitlist_exits,Ontario,Deaths,Lung bilateral adult,10
+2022,waitlist_exits,Ontario,Total,Lung bilateral adult,18
+2022,waitlist_exits,Quebec,Withdrawals,Lung bilateral adult,6
+2022,waitlist_exits,Quebec,Deaths,Lung bilateral adult,2
+2022,waitlist_exits,Quebec,Total,Lung bilateral adult,8
+2022,waitlist_exits,Nova Scotia,Withdrawals,Lung bilateral adult,0
+2022,waitlist_exits,Nova Scotia,Deaths,Lung bilateral adult,0
+2022,waitlist_exits,Nova Scotia,Total,Lung bilateral adult,0
+2022,waitlist_exits,Canada,Withdrawals,Lung bilateral adult,28
+2022,waitlist_exits,Canada,Deaths,Lung bilateral adult,31
+2022,waitlist_exits,Canada,Total,Lung bilateral adult,59
+2022,waitlist_exits,British Columbia,Withdrawals,Pancreas whole,4
+2022,waitlist_exits,British Columbia,Deaths,Pancreas whole,0
+2022,waitlist_exits,British Columbia,Total,Pancreas whole,4
+2022,waitlist_exits,Alberta,Withdrawals,Pancreas whole,0
+2022,waitlist_exits,Alberta,Deaths,Pancreas whole,0
+2022,waitlist_exits,Alberta,Total,Pancreas whole,0
+2022,waitlist_exits,Saskatchewan,Withdrawals,Pancreas whole,0
+2022,waitlist_exits,Saskatchewan,Deaths,Pancreas whole,0
+2022,waitlist_exits,Saskatchewan,Total,Pancreas whole,0
+2022,waitlist_exits,Manitoba,Withdrawals,Pancreas whole,0
+2022,waitlist_exits,Manitoba,Deaths,Pancreas whole,0
+2022,waitlist_exits,Manitoba,Total,Pancreas whole,0
+2022,waitlist_exits,Ontario,Withdrawals,Pancreas whole,1
+2022,waitlist_exits,Ontario,Deaths,Pancreas whole,1
+2022,waitlist_exits,Ontario,Total,Pancreas whole,2
+2022,waitlist_exits,Quebec,Withdrawals,Pancreas whole,0
+2022,waitlist_exits,Quebec,Deaths,Pancreas whole,0
+2022,waitlist_exits,Quebec,Total,Pancreas whole,0
+2022,waitlist_exits,Nova Scotia,Withdrawals,Pancreas whole,0
+2022,waitlist_exits,Nova Scotia,Deaths,Pancreas whole,0
+2022,waitlist_exits,Nova Scotia,Total,Pancreas whole,0
+2022,waitlist_exits,Canada,Withdrawals,Pancreas whole,5
+2022,waitlist_exits,Canada,Deaths,Pancreas whole,1
+2022,waitlist_exits,Canada,Total,Pancreas whole,6
+2022,waitlist_exits,British Columbia,Withdrawals,Pancreas islet,0
+2022,waitlist_exits,British Columbia,Deaths,Pancreas islet,1
+2022,waitlist_exits,British Columbia,Total,Pancreas islet,1
+2022,waitlist_exits,Alberta,Withdrawals,Pancreas islet,0
+2022,waitlist_exits,Alberta,Deaths,Pancreas islet,0
+2022,waitlist_exits,Alberta,Total,Pancreas islet,0
+2022,waitlist_exits,Saskatchewan,Withdrawals,Pancreas islet,0
+2022,waitlist_exits,Saskatchewan,Deaths,Pancreas islet,0
+2022,waitlist_exits,Saskatchewan,Total,Pancreas islet,0
+2022,waitlist_exits,Manitoba,Withdrawals,Pancreas islet,0
+2022,waitlist_exits,Manitoba,Deaths,Pancreas islet,0
+2022,waitlist_exits,Manitoba,Total,Pancreas islet,0
+2022,waitlist_exits,Ontario,Withdrawals,Pancreas islet,1
+2022,waitlist_exits,Ontario,Deaths,Pancreas islet,0
+2022,waitlist_exits,Ontario,Total,Pancreas islet,1
+2022,waitlist_exits,Quebec,Withdrawals,Pancreas islet,0
+2022,waitlist_exits,Quebec,Deaths,Pancreas islet,1
+2022,waitlist_exits,Quebec,Total,Pancreas islet,1
+2022,waitlist_exits,Nova Scotia,Withdrawals,Pancreas islet,0
+2022,waitlist_exits,Nova Scotia,Deaths,Pancreas islet,0
+2022,waitlist_exits,Nova Scotia,Total,Pancreas islet,0
+2022,waitlist_exits,Canada,Withdrawals,Pancreas islet,1
+2022,waitlist_exits,Canada,Deaths,Pancreas islet,2
+2022,waitlist_exits,Canada,Total,Pancreas islet,3
+2022,waitlist_exits,British Columbia,Withdrawals,Pancreas segment,0
+2022,waitlist_exits,British Columbia,Deaths,Pancreas segment,0
+2022,waitlist_exits,British Columbia,Total,Pancreas segment,0
+2022,waitlist_exits,Alberta,Withdrawals,Pancreas segment,0
+2022,waitlist_exits,Alberta,Deaths,Pancreas segment,0
+2022,waitlist_exits,Alberta,Total,Pancreas segment,0
+2022,waitlist_exits,Saskatchewan,Withdrawals,Pancreas segment,0
+2022,waitlist_exits,Saskatchewan,Deaths,Pancreas segment,0
+2022,waitlist_exits,Saskatchewan,Total,Pancreas segment,0
+2022,waitlist_exits,Manitoba,Withdrawals,Pancreas segment,0
+2022,waitlist_exits,Manitoba,Deaths,Pancreas segment,0
+2022,waitlist_exits,Manitoba,Total,Pancreas segment,0
+2022,waitlist_exits,Ontario,Withdrawals,Pancreas segment,0
+2022,waitlist_exits,Ontario,Deaths,Pancreas segment,0
+2022,waitlist_exits,Ontario,Total,Pancreas segment,0
+2022,waitlist_exits,Quebec,Withdrawals,Pancreas segment,0
+2022,waitlist_exits,Quebec,Deaths,Pancreas segment,0
+2022,waitlist_exits,Quebec,Total,Pancreas segment,0
+2022,waitlist_exits,Nova Scotia,Withdrawals,Pancreas segment,0
+2022,waitlist_exits,Nova Scotia,Deaths,Pancreas segment,0
+2022,waitlist_exits,Nova Scotia,Total,Pancreas segment,0
+2022,waitlist_exits,Canada,Withdrawals,Pancreas segment,0
+2022,waitlist_exits,Canada,Deaths,Pancreas segment,0
+2022,waitlist_exits,Canada,Total,Pancreas segment,0
+2022,waitlist_exits,British Columbia,Withdrawals,Combination transplants,1
+2022,waitlist_exits,British Columbia,Deaths,Combination transplants,0
+2022,waitlist_exits,British Columbia,Total,Combination transplants,1
+2022,waitlist_exits,Alberta,Withdrawals,Combination transplants,0
+2022,waitlist_exits,Alberta,Deaths,Combination transplants,0
+2022,waitlist_exits,Alberta,Total,Combination transplants,0
+2022,waitlist_exits,Saskatchewan,Withdrawals,Combination transplants,0
+2022,waitlist_exits,Saskatchewan,Deaths,Combination transplants,0
+2022,waitlist_exits,Saskatchewan,Total,Combination transplants,0
+2022,waitlist_exits,Manitoba,Withdrawals,Combination transplants,0
+2022,waitlist_exits,Manitoba,Deaths,Combination transplants,0
+2022,waitlist_exits,Manitoba,Total,Combination transplants,0
+2022,waitlist_exits,Ontario,Withdrawals,Combination transplants,12
+2022,waitlist_exits,Ontario,Deaths,Combination transplants,4
+2022,waitlist_exits,Ontario,Total,Combination transplants,16
+2022,waitlist_exits,Quebec,Withdrawals,Combination transplants,1
+2022,waitlist_exits,Quebec,Deaths,Combination transplants,1
+2022,waitlist_exits,Quebec,Total,Combination transplants,2
+2022,waitlist_exits,Nova Scotia,Withdrawals,Combination transplants,0
+2022,waitlist_exits,Nova Scotia,Deaths,Combination transplants,0
+2022,waitlist_exits,Nova Scotia,Total,Combination transplants,0
+2022,waitlist_exits,Canada,Withdrawals,Combination transplants,14
+2022,waitlist_exits,Canada,Deaths,Combination transplants,5
+2022,waitlist_exits,Canada,Total,Combination transplants,19
+2022,waitlist_exits,British Columbia,Withdrawals,Overall total,128
+2022,waitlist_exits,British Columbia,Deaths,Overall total,10
+2022,waitlist_exits,British Columbia,Total,Overall total,138
+2022,waitlist_exits,Alberta,Withdrawals,Overall total,17
+2022,waitlist_exits,Alberta,Deaths,Overall total,44
+2022,waitlist_exits,Alberta,Total,Overall total,61
+2022,waitlist_exits,Saskatchewan,Withdrawals,Overall total,0
+2022,waitlist_exits,Saskatchewan,Deaths,Overall total,0
+2022,waitlist_exits,Saskatchewan,Total,Overall total,0
+2022,waitlist_exits,Manitoba,Withdrawals,Overall total,19
+2022,waitlist_exits,Manitoba,Deaths,Overall total,20
+2022,waitlist_exits,Manitoba,Total,Overall total,39
+2022,waitlist_exits,Ontario,Withdrawals,Overall total,176
+2022,waitlist_exits,Ontario,Deaths,Overall total,146
+2022,waitlist_exits,Ontario,Total,Overall total,322
+2022,waitlist_exits,Quebec,Withdrawals,Overall total,73
+2022,waitlist_exits,Quebec,Deaths,Overall total,47
+2022,waitlist_exits,Quebec,Total,Overall total,120
+2022,waitlist_exits,Nova Scotia,Withdrawals,Overall total,18
+2022,waitlist_exits,Nova Scotia,Deaths,Overall total,3
+2022,waitlist_exits,Nova Scotia,Total,Overall total,21
+2022,waitlist_exits,Canada,Withdrawals,Overall total,431
+2022,waitlist_exits,Canada,Deaths,Overall total,270
+2022,waitlist_exits,Canada,Total,Overall total,701

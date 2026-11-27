@@ -1,0 +1,91 @@
+region,donor_type,year,donors
+British Columbia,NDD,2018,79
+British Columbia,DCD,2018,43
+Alberta,NDD,2018,50
+Alberta,DCD,2018,21
+Saskatchewan,NDD,2018,13
+Saskatchewan,DCD,2018,3
+Manitoba,NDD,2018,18
+Manitoba,DCD,2018,4
+Ontario,NDD,2018,215
+Ontario,DCD,2018,118
+Quebec,NDD,2018,126
+Quebec,DCD,2018,38
+Nova Scotia,NDD,2018,18
+Nova Scotia,DCD,2018,3
+Other Atlantic,NDD,2018,13
+Other Atlantic,DCD,2018,0
+Canada,NDD,2018,532
+Canada,DCD,2018,230
+British Columbia,NDD,2019,91
+British Columbia,DCD,2019,26
+Alberta,NDD,2019,60
+Alberta,DCD,2019,9
+Saskatchewan,NDD,2019,12
+Saskatchewan,DCD,2019,7
+Manitoba,NDD,2019,12
+Manitoba,DCD,2019,5
+Ontario,NDD,2019,231
+Ontario,DCD,2019,151
+Quebec,NDD,2019,143
+Quebec,DCD,2019,36
+Nova Scotia,NDD,2019,14
+Nova Scotia,DCD,2019,7
+Other Atlantic,NDD,2019,16
+Other Atlantic,DCD,2019,2
+Canada,NDD,2019,579
+Canada,DCD,2019,243
+British Columbia,NDD,2020,82
+British Columbia,DCD,2020,28
+Alberta,NDD,2020,54
+Alberta,DCD,2020,20
+Saskatchewan,NDD,2020,15
+Saskatchewan,DCD,2020,4
+Manitoba,NDD,2020,15
+Manitoba,DCD,2020,5
+Ontario,NDD,2020,218
+Ontario,DCD,2020,96
+Quebec,NDD,2020,109
+Quebec,DCD,2020,34
+Nova Scotia,NDD,2020,29
+Nova Scotia,DCD,2020,5
+Other Atlantic,NDD,2020,16
+Other Atlantic,DCD,2020,4
+Canada,NDD,2020,538
+Canada,DCD,2020,196
+British Columbia,NDD,2021,99
+British Columbia,DCD,2021,51
+Alberta,NDD,2021,60
+Alberta,DCD,2021,9
+Saskatchewan,NDD,2021,13
+Saskatchewan,DCD,2021,11
+Manitoba,NDD,2021,6
+Manitoba,DCD,2021,1
+Ontario,NDD,2021,197
+Ontario,DCD,2021,102
+Quebec,NDD,2021,100
+Quebec,DCD,2021,44
+Nova Scotia,NDD,2021,11
+Nova Scotia,DCD,2021,10
+Other Atlantic,NDD,2021,16
+Other Atlantic,DCD,2021,4
+Canada,NDD,2021,502
+Canada,DCD,2021,232
+British Columbia,NDD,2022,115
+British Columbia,DCD,2022,44
+Alberta,NDD,2022,80
+Alberta,DCD,2022,17
+Saskatchewan,NDD,2022,10
+Saskatchewan,DCD,2022,10
+Manitoba,NDD,2022,5
+Manitoba,DCD,2022,8
+Ontario,NDD,2022,207
+Ontario,DCD,2022,121
+Quebec,NDD,2022,118
+Quebec,DCD,2022,53
+Nova Scotia,NDD,2022,12
+Nova Scotia,DCD,2022,5
+Other Atlantic,NDD,2022,14
+Other Atlantic,DCD,2022,4
+Canada,NDD,2022,561
+Canada,DCD,2022,262

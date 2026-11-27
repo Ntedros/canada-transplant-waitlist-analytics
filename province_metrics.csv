@@ -1,0 +1,9 @@
+region,transplants,waiting,deaths_on_waitlist,waiting_per_transplant,deaths_per_100_waiting,living_donor_share,dcd_share_deceased,on_hold_share
+Alberta,495.0,486.0,44.0,0.982,9.053,0.151,0.163,0.459
+British Columbia,465.0,527.0,10.0,1.133,1.898,0.159,0.228,0.583
+Canada,2936.0,3777.0,270.0,1.286,7.149,0.196,0.249,0.411
+Manitoba,67.0,235.0,20.0,3.507,8.511,0.433,0.5,0.489
+Nova Scotia,102.0,197.0,3.0,1.931,1.523,0.147,0.195,0.325
+Ontario,1217.0,1331.0,146.0,1.094,10.969,0.253,0.289,0.407
+Quebec,553.0,913.0,47.0,1.651,5.148,0.127,0.242,0.279
+Saskatchewan,37.0,88.0,0.0,2.378,0.0,0.162,0.452,0.511
