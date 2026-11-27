@@ -44,3 +44,16 @@ SELECT
 FROM donor_trend
 GROUP BY region
 ORDER BY change;
+
+-- 5. National transplants by decade (historical table, from etl_historical.py)
+SELECT
+    (year / 10) * 10 AS decade,
+    ROUND(AVG(total), 0) AS avg_transplants_per_year
+FROM (
+    SELECT year, SUM(transplants) AS total
+    FROM historical_transplants
+    WHERE organ = 'Total' AND donor_type = 'Total'
+    GROUP BY year
+)
+GROUP BY decade
+ORDER BY decade;

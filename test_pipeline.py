@@ -15,6 +15,8 @@ from etl import (
     tidy_trend,
     to_number,
 )
+from etl_historical import historical_donors, historical_transplants, national_series
+from forecast import MODELS, backtest, forecast, score
 from model import cluster_provinces, forecast_trend
 
 ROOT = Path(__file__).parent
@@ -102,6 +104,7 @@ def test_sql_queries_run(tmp_path, counts, trend):
     with sqlite3.connect(db) as con:
         counts.to_sql("counts", con, index=False)
         trend.to_sql("donor_trend", con, index=False)
+        historical_transplants().to_sql("historical_transplants", con, index=False)
         sql = (ROOT / "queries.sql").read_text()
         statements = [s for s in sql.split(";") if "SELECT" in s]
         for s in statements:
@@ -109,3 +112,57 @@ def test_sql_queries_run(tmp_path, counts, trend):
                 line for line in s.splitlines() if not line.startswith(".")
             )
             assert con.execute(body).fetchall()
+
+
+# ---------------------------------------------------------- historical data
+
+
+@pytest.fixture(scope="module")
+def history():
+    return national_series(historical_transplants(), historical_donors())
+
+
+def test_historical_merged_cells_filled():
+    tx = historical_transplants()
+    assert tx.age_group.notna().all() and tx.organ.notna().all()
+    assert set(tx.age_group) == {"Adult", "Pediatric"}
+
+
+def test_historical_organ_rows_add_up_to_total():
+    tx = historical_transplants()
+    t = tx[(tx.year == 2024) & (tx.age_group == "Adult")]
+    total = t[(t.organ == "Total") & (t.donor_type == "Total")].transplants.sum()
+    by_organ = t[
+        (t.organ != "Total")
+        & ((t.donor_type == "Total") | ~t.organ.isin(["Kidney", "Liver", "Lung"]))
+    ]
+    assert by_organ.transplants.sum() == total
+
+
+def test_donor_types_add_up(history):
+    h = history.dropna()
+    assert (h.living_donors + h.deceased_donors == h.total_donors).all()
+
+
+def test_every_model_returns_the_right_horizon(history):
+    y = history.transplants.dropna().astype(float)
+    for name, model in MODELS.items():
+        assert len(model(y, 3)) == 3, name
+
+
+def test_backtest_only_uses_past_data(history):
+    y = history.transplants.dropna().astype(float)
+    bt = backtest(y, years=[2015])
+    naive_pred = bt[bt.model == "naive"].pred.iloc[0]
+    assert (
+        naive_pred == y.loc[2014]
+    )  # naive forecast for 2015 must equal the 2014 value
+
+
+def test_forecast_ranges_widen_with_horizon(history):
+    y = history.transplants.dropna().astype(float)
+    bt = backtest(y)
+    best = score(bt).index[0]
+    f = forecast(y, bt, best)
+    widths = (f.high - f.low).tolist()
+    assert widths == sorted(widths) and (f.low <= f.forecast).all()
